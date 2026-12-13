@@ -6,6 +6,7 @@
 - **Verbessert:** Website-Einstellungen lassen sich auch bei inaktivem Elementor vorbereiten.
 - **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
 - **Verbessert:** Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer.
+- **Verbessert:** Überarbeitete Plugin-Icons und Banner mit einheitlichen deutschen und englischen Grafiken.
 
 ## 1.1.2 · 9. November 2026
 

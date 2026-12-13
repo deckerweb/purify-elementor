@@ -18,6 +18,10 @@
         [
           "Improved",
           "Adds plugin details and localized newsletter links to the plugin list and admin footer."
+        ],
+        [
+          "Improved",
+          "Refreshed plugin icons and banners with consistent English and German artwork."
         ]
       ],
       "de": [
@@ -36,6 +40,10 @@
         [
           "Verbessert",
           "Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer."
+        ],
+        [
+          "Verbessert",
+          "Überarbeitete Plugin-Icons und Banner mit einheitlichen deutschen und englischen Grafiken."
         ]
       ]
     },

@@ -38,6 +38,7 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 * Improved: Website preferences can be prepared even when Elementor is inactive.
 * Improved: Includes PHP translation files alongside the existing translation formats.
 * Improved: Adds plugin details and localized newsletter links to the plugin list and admin footer.
+* Improved: Refreshed plugin icons and banners with consistent English and German artwork.
 = 1.1.2 · November 9, 2026 =
 * Fixed: Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
 = 1.1.1 · October 21, 2026 =

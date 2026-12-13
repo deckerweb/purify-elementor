@@ -90,6 +90,7 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 - **Improved:** Website preferences can be prepared even when Elementor is inactive.
 - **Improved:** Includes PHP translation files alongside the existing translation formats.
 - **Improved:** Adds plugin details and localized newsletter links to the plugin list and admin footer.
+- **Improved:** Refreshed plugin icons and banners with consistent English and German artwork.
 
 ### 1.1.2 · November 9, 2026
 
@@ -133,6 +134,6 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 
 Developer and publisher: David Decker – DECKERWEB. GitHub direct distribution; no WordPress.org build. [Issues](https://github.com/deckerweb/purify-elementor/issues) · [Security](SECURITY.md) · [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb)
 
-Copyright © 2026 David Decker – DECKERWEB. GPL-2.0-or-later. Embedded Library and updater are deckerweb components under the same license. Focus artwork: native SVG vector shapes and IBM Plex Sans glyph outlines (SIL OFL 1.1), without embedded raster images or external resources. [Font license](assets/artwork/licenses/OFL-IBM-Plex-Sans.txt).
+Copyright © 2026 David Decker – DECKERWEB. GPL-2.0-or-later. Embedded Library and updater are deckerweb components under the same license. Focus artwork: native SVG vector shapes, gradients, geometric textures and IBM Plex Sans glyph outlines (SIL OFL 1.1), without embedded raster images or external resources. [Font license](assets/artwork/licenses/OFL-IBM-Plex-Sans.txt).
 
 [Plugin website](https://deckerwebplugins.com/en/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=en)

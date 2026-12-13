@@ -18,7 +18,7 @@ add_action( 'init', static function () {
     $updater_class = require __DIR__ . '/deckerweb-github-release-updater-v2.php';
     if ( ! is_string( $updater_class ) || ! class_exists( $updater_class, false ) || ! defined( $updater_class . '::SUPPORTS_HOST_TRANSLATIONS' ) || ! constant( $updater_class . '::SUPPORTS_HOST_TRANSLATIONS' ) ) { $GLOBALS['ddw_pe_updater_unavailable'] = true; return; }
     $language = 0 === strpos( DDW_Purify_Elementor::locale(), 'de' ) ? 'de' : 'en';
-    // Selected artwork: concept 02, Focus; localized bundled PNG/SVG assets.
+    // Localized bundled artwork shared by native plugin details and updates.
     $base = 'assets/artwork/';
     $artwork = array(
         'icons' => array(
