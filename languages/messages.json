@@ -1282,5 +1282,173 @@
   "GitHub repository": {
     "de_DE": "GitHub-Repository",
     "de_DE_formal": "GitHub-Repository"
+  },
+  "Invalid request.": {
+    "de_DE": "Ungültige Anfrage.",
+    "de_DE_formal": "Ungültige Anfrage."
+  },
+  "Save these personal choices with Update Profile. Existing editor tabs need a reload.": {
+    "de_DE": "Diese persönlichen Optionen werden mit „Profil aktualisieren“ gespeichert. Bereits geöffnete Editor-Tabs müssen neu geladen werden.",
+    "de_DE_formal": "Diese persönlichen Optionen werden mit „Profil aktualisieren“ gespeichert. Bereits geöffnete Editor-Tabs müssen neu geladen werden."
+  },
+  "The pause affects only this login for 15 minutes; website settings and other users stay unchanged.": {
+    "de_DE": "Die Pause gilt nur für diese Anmeldung und für 15 Minuten; Website-Einstellungen und andere Nutzer bleiben unverändert.",
+    "de_DE_formal": "Die Pause gilt nur für diese Anmeldung und für 15 Minuten; Website-Einstellungen und andere Nutzer bleiben unverändert."
+  },
+  "Compact widget overview": {
+    "de_DE": "Kompakte Widgetübersicht",
+    "de_DE_formal": "Kompakte Widgetübersicht"
+  },
+  "Hide clearly paid remote templates in my library view": {
+    "de_DE": "Eindeutig kostenpflichtige Remote-Vorlagen in meiner Bibliotheksansicht ausblenden",
+    "de_DE_formal": "Eindeutig kostenpflichtige Remote-Vorlagen in meiner Bibliotheksansicht ausblenden"
+  },
+  "Only for you on this website. Local and cloud templates and entries with unknown access requirements stay visible. A free Elementor account may still be required.": {
+    "de_DE": "Nur für dich auf dieser Website. Lokale Vorlagen, Cloud-Vorlagen und Einträge mit unbekannten Zugriffsvoraussetzungen bleiben sichtbar. Ein kostenloses Elementor-Konto kann weiterhin erforderlich sein.",
+    "de_DE_formal": "Nur für Sie auf dieser Website. Lokale Vorlagen, Cloud-Vorlagen und Einträge mit unbekannten Zugriffsvoraussetzungen bleiben sichtbar. Ein kostenloses Elementor-Konto kann weiterhin erforderlich sein."
+  },
+  "My editor preferences": {
+    "de_DE": "Meine Editor-Vorlieben",
+    "de_DE_formal": "Meine Editor-Vorlieben"
+  },
+  "Personal preferences saved.": {
+    "de_DE": "Persönliche Vorlieben gespeichert.",
+    "de_DE_formal": "Persönliche Vorlieben gespeichert."
+  },
+  "Save my preferences": {
+    "de_DE": "Meine Vorlieben speichern",
+    "de_DE_formal": "Meine Vorlieben speichern"
+  },
+  "Compare without cleanup": {
+    "de_DE": "Ohne Bereinigung vergleichen",
+    "de_DE_formal": "Ohne Bereinigung vergleichen"
+  },
+  "Pause all Purify adjustments for this login for 15 minutes. Other users and website settings are unaffected. The next page load resumes automatically after expiry; save before reloading an existing editor tab.": {
+    "de_DE": "Alle Purify-Anpassungen für diese Anmeldung 15 Minuten pausieren. Andere Nutzer und Website-Einstellungen bleiben unverändert. Nach Ablauf setzt der nächste Seitenaufruf die Bereinigung automatisch fort; vor dem Neuladen eines offenen Editor-Tabs bitte Änderungen speichern.",
+    "de_DE_formal": "Alle Purify-Anpassungen für diese Anmeldung 15 Minuten pausieren. Andere Nutzer und Website-Einstellungen bleiben unverändert. Nach Ablauf setzt der nächste Seitenaufruf die Bereinigung automatisch fort; vor dem Neuladen eines offenen Editor-Tabs bitte Änderungen speichern."
+  },
+  "Local support information": {
+    "de_DE": "Lokale Supportinformationen",
+    "de_DE_formal": "Lokale Supportinformationen"
+  },
+  "Local information only. No site address, user details, login tokens or content are included or sent anywhere.": {
+    "de_DE": "Ausschließlich lokale Informationen. Website-Adresse, Nutzerdaten, Anmeldetoken und Inhalte werden weder aufgenommen noch übertragen.",
+    "de_DE_formal": "Ausschließlich lokale Informationen. Website-Adresse, Nutzerdaten, Anmeldetoken und Inhalte werden weder aufgenommen noch übertragen."
+  },
+  "Show diagnostic information": {
+    "de_DE": "Diagnoseinformationen anzeigen",
+    "de_DE_formal": "Diagnoseinformationen anzeigen"
+  },
+  "Diagnostic information": {
+    "de_DE": "Diagnoseinformationen",
+    "de_DE_formal": "Diagnoseinformationen"
+  },
+  "Copy information": {
+    "de_DE": "Informationen kopieren",
+    "de_DE_formal": "Informationen kopieren"
+  },
+  "Cleanup is paused for this login.": {
+    "de_DE": "Die Bereinigung pausiert für diese Anmeldung.",
+    "de_DE_formal": "Die Bereinigung pausiert für diese Anmeldung."
+  },
+  "Resume cleanup now": {
+    "de_DE": "Bereinigung jetzt fortsetzen",
+    "de_DE_formal": "Bereinigung jetzt fortsetzen"
+  },
+  "Pause for 15 minutes": {
+    "de_DE": "Für 15 Minuten pausieren",
+    "de_DE_formal": "Für 15 Minuten pausieren"
+  },
+  "Purify: paused": {
+    "de_DE": "Purify: pausiert",
+    "de_DE_formal": "Purify: pausiert"
+  },
+  "Detected": {
+    "de_DE": "Erkannt",
+    "de_DE_formal": "Erkannt"
+  },
+  "Current login pause:": {
+    "de_DE": "Pause dieser Anmeldung:",
+    "de_DE_formal": "Pause dieser Anmeldung:"
+  },
+  "Off": {
+    "de_DE": "Aus",
+    "de_DE_formal": "Aus"
+  },
+  "Dependency unavailable": {
+    "de_DE": "Abhängigkeit nicht verfügbar",
+    "de_DE_formal": "Abhängigkeit nicht verfügbar"
+  },
+  "Paused for this login": {
+    "de_DE": "Für diese Anmeldung pausiert",
+    "de_DE_formal": "Für diese Anmeldung pausiert"
+  },
+  "Not inspected on this page": {
+    "de_DE": "Auf dieser Seite nicht geprüft",
+    "de_DE_formal": "Auf dieser Seite nicht geprüft"
+  },
+  "Editor and remote template targets are not present on this settings page. Their absence here is not a compatibility failure.": {
+    "de_DE": "Editor-Ziele und Remote-Vorlagen sind auf dieser Einstellungsseite nicht vorhanden. Ihr Fehlen an dieser Stelle bedeutet keinen Kompatibilitätsfehler.",
+    "de_DE_formal": "Editor-Ziele und Remote-Vorlagen sind auf dieser Einstellungsseite nicht vorhanden. Ihr Fehlen an dieser Stelle bedeutet keinen Kompatibilitätsfehler."
+  },
+  "No version allowlist is used. Missing individual targets never disable the other cleanup rules.": {
+    "de_DE": "Es gibt keine Versionsfreigabeliste. Fehlende einzelne Ziele schalten die übrigen Bereinigungsregeln nicht ab.",
+    "de_DE_formal": "Es gibt keine Versionsfreigabeliste. Fehlende einzelne Ziele schalten die übrigen Bereinigungsregeln nicht ab."
+  },
+  "Hide paid templates": {
+    "de_DE": "Kostenpflichtige Vorlagen ausblenden",
+    "de_DE_formal": "Kostenpflichtige Vorlagen ausblenden"
+  },
+  "Local, cloud and unclassified templates remain visible. A free account may still be required.": {
+    "de_DE": "Lokale Vorlagen, Cloud-Vorlagen und nicht eindeutig eingestufte Vorlagen bleiben sichtbar. Ein kostenloses Konto kann weiterhin erforderlich sein.",
+    "de_DE_formal": "Lokale Vorlagen, Cloud-Vorlagen und nicht eindeutig eingestufte Vorlagen bleiben sichtbar. Ein kostenloses Konto kann weiterhin erforderlich sein."
+  },
+  "No clearly free templates are visible in these results. Turn off the filter to see all results.": {
+    "de_DE": "In diesen Ergebnissen sind keine eindeutig kostenlosen Vorlagen sichtbar. Den Filter ausschalten, um alle Ergebnisse zu sehen.",
+    "de_DE_formal": "In diesen Ergebnissen sind keine eindeutig kostenlosen Vorlagen sichtbar. Den Filter ausschalten, um alle Ergebnisse zu sehen."
+  },
+  "Purify is paused for this login.": {
+    "de_DE": "Purify pausiert für diese Anmeldung.",
+    "de_DE_formal": "Purify pausiert für diese Anmeldung."
+  },
+  "The pause has ended. Save your changes, then reload to restore cleanup.": {
+    "de_DE": "Die Pause ist beendet. Änderungen speichern und anschließend neu laden, um die Bereinigung fortzusetzen.",
+    "de_DE_formal": "Die Pause ist beendet. Änderungen speichern und anschließend neu laden, um die Bereinigung fortzusetzen."
+  },
+  "Resume cleanup": {
+    "de_DE": "Bereinigung fortsetzen",
+    "de_DE_formal": "Bereinigung fortsetzen"
+  },
+  "Website cleanup settings": {
+    "de_DE": "Bereinigungseinstellungen der Website",
+    "de_DE_formal": "Bereinigungseinstellungen der Website"
+  },
+  "Choose a starting profile:": {
+    "de_DE": "Ausgangsprofil wählen:",
+    "de_DE_formal": "Ausgangsprofil wählen:"
+  },
+  "Keep current choices": {
+    "de_DE": "Aktuelle Auswahl beibehalten",
+    "de_DE_formal": "Aktuelle Auswahl beibehalten"
+  },
+  "Gentle": {
+    "de_DE": "Zurückhaltend",
+    "de_DE_formal": "Zurückhaltend"
+  },
+  "Thorough cleanup": {
+    "de_DE": "Konsequent aufräumen",
+    "de_DE_formal": "Konsequent aufräumen"
+  },
+  "Apply to this form": {
+    "de_DE": "In dieses Formular übernehmen",
+    "de_DE_formal": "In dieses Formular übernehmen"
+  },
+  "Profiles only fill the website checkboxes below. Nothing changes until you save; personal preferences stay untouched.": {
+    "de_DE": "Profile setzen nur die folgenden Website-Kontrollkästchen. Erst Speichern übernimmt die Auswahl; persönliche Vorlieben bleiben unverändert.",
+    "de_DE_formal": "Profile setzen nur die folgenden Website-Kontrollkästchen. Erst Speichern übernimmt die Auswahl; persönliche Vorlieben bleiben unverändert."
+  },
+  "Select and copy the information manually.": {
+    "de_DE": "Informationen bitte markieren und manuell kopieren.",
+    "de_DE_formal": "Informationen bitte markieren und manuell kopieren."
   }
 }

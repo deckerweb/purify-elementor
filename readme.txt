@@ -27,13 +27,17 @@ Yes. Home is initially hidden; Account and MCP are initially shown. Change their
 No. Pro widgets, content and license data are not removed. Audited Pro-only entry points are hidden only in Free.
 
 = What happens after deactivation or uninstall? =
-Purify preferences and Elementor data remain. Only temporary host/shared component data is cleaned according to ownership.
+Website preferences, personal editor choices and Elementor data remain. The comparison pause expires automatically with its short-lived cookie. Only temporary host/shared component data is cleaned according to ownership.
 
 = Does it support every Elementor version and Multisite? =
 Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim.
 
 == Changelog ==
 = 1.2.0 · December 13, 2026 =
+* New: Temporarily pause Purify for the current login for 15 minutes without changing website settings.
+* New: Copy local support information without site addresses, user details or content.
+* New: Use gentle or thorough cleanup profiles as editable starting points.
+* New: Choose a personal compact widget overview and hide clearly paid remote templates in the classic library view.
 * Improved: Cleanup remains enabled after Elementor updates and skips only promotional targets that are no longer available.
 * Improved: Website preferences can be prepared even when Elementor is inactive.
 * Improved: Includes PHP translation files alongside the existing translation formats.

@@ -1,0 +1,13 @@
+#elementor-panel.ddw-pe-compact .elementor-element .icon{font-size:23px;margin-block:7px}
+#elementor-panel.ddw-pe-compact .elementor-element .title{font-size:11px;line-height:1.35;padding:0 6px 8px;white-space:normal;overflow-wrap:anywhere;min-height:30px}
+#elementor-panel.ddw-pe-compact .elementor-element{min-height:76px}
+#elementor-panel.ddw-pe-compact .elementor-element:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+#elementor-template-library-templates.ddw-pe-free-templates .elementor-template-library-template-remote.ddw-pe-paid-template{display:none!important}
+#ddw-pe-free-filter{padding:10px 20px;text-align:start;border-bottom:1px solid #9995;color:inherit}
+#ddw-pe-free-filter input{margin-inline-end:5px}
+#ddw-pe-free-filter p{font-size:12px;line-height:1.5;margin:6px 0}
+#ddw-pe-free-filter[hidden],#ddw-pe-free-filter .ddw-pe-template-empty[hidden]{display:none!important}
+#ddw-pe-free-filter .ddw-pe-template-empty{font-weight:600}
+#ddw-pe-editor-pause{padding:10px 14px;background:#fff2cf;color:#322b16;font-size:12px;line-height:1.5}
+#ddw-pe-editor-pause p{margin:0 0 6px}
+#ddw-pe-editor-pause button{padding:5px 9px;border:1px solid currentColor;border-radius:3px;background:transparent;color:inherit;cursor:pointer}

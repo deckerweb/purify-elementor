@@ -2,6 +2,10 @@
 
 ## 1.2.0 · December 13, 2026
 
+- **New:** Temporarily pause Purify for the current login for 15 minutes without changing website settings.
+- **New:** Copy local support information without site addresses, user details or content.
+- **New:** Use gentle or thorough cleanup profiles as editable starting points.
+- **New:** Choose a personal compact widget overview and hide clearly paid remote templates in the classic library view.
 - **Improved:** Cleanup remains enabled after Elementor updates and skips only promotional targets that are no longer available.
 - **Improved:** Website preferences can be prepared even when Elementor is inactive.
 - **Improved:** Includes PHP translation files alongside the existing translation formats.

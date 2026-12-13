@@ -1,4 +1,8 @@
 = 1.2.0 · 13. Dezember 2026 =
+* Neu: Purify für die aktuelle Anmeldung 15 Minuten pausieren, ohne Website-Einstellungen zu ändern.
+* Neu: Lokale Supportinformationen ohne Website-Adressen, Nutzerdaten oder Inhalte kopieren.
+* Neu: Zurückhaltende oder konsequente Bereinigungsprofile als anpassbare Ausgangspunkte verwenden.
+* Neu: Persönlich eine kompakte Widgetübersicht wählen und eindeutig kostenpflichtige Remote-Vorlagen in der klassischen Bibliotheksansicht ausblenden.
 * Verbessert: Die Bereinigung bleibt nach Elementor-Updates aktiv und überspringt nur nicht mehr vorhandene Werbeziele.
 * Verbessert: Website-Einstellungen lassen sich auch bei inaktivem Elementor vorbereiten.
 * Verbessert: Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.

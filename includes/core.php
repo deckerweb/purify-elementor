@@ -82,7 +82,7 @@ class DDW_Purify_Elementor {
      * Determine whether Elementor is available for cleanup.
      * @return bool Result of this operation.
      */
-    private function active() { return defined( 'ELEMENTOR_VERSION' ); }
+    private function active() { return defined( 'ELEMENTOR_VERSION' ) && ! ( class_exists( 'DDW_PE_Comfort', false ) && DDW_PE_Comfort::is_paused() ); }
     /**
      * Resolve the active WordPress interface locale, including temporary locale switches.
      * @return string Active locale; user preference is the standalone fallback.
@@ -321,6 +321,7 @@ JS;
         if ( 'settings_page_purify-elementor' !== $hook ) { return; }
         wp_enqueue_style( 'ddw-pe-settings', plugins_url( 'assets/settings.css', DDW_PE_PLUGIN_FILE ), array(), self::VERSION );
         wp_enqueue_script( 'ddw-pe-settings', plugins_url( 'assets/settings.js', DDW_PE_PLUGIN_FILE ), array(), self::VERSION, true );
+        wp_localize_script( 'ddw-pe-settings', 'ddwPeSettings', array( 'copied' => self::text( 'Copied.', 'Kopiert.' ), 'select' => self::text( 'Select and copy the information manually.', 'Informationen bitte markieren und manuell kopieren.' ) ) );
     }
     /**
      * Enqueue targeted Elementor admin cleanup styles.
@@ -492,11 +493,13 @@ JS;
      */
     public function compatibility_status() {
         if ( ! current_user_can( 'manage_options' ) ) { return; }
-        $missing = ! $this->active();
+        $missing = ! defined( 'ELEMENTOR_VERSION' );
         $elementor = $missing ? self::text( 'Not active', 'Nicht aktiv' ) : ELEMENTOR_VERSION;
         $pro = defined( 'ELEMENTOR_PRO_VERSION' ) ? ELEMENTOR_PRO_VERSION : ( self::has_pro() ? self::text( 'Detected; version unavailable', 'Erkannt; Version nicht verfügbar' ) : self::text( 'Not active', 'Nicht aktiv' ) );
-        if ( ! $this->active() ) {
+        if ( $missing ) {
             $state = self::text( 'Paused: Elementor is not active. You can prepare your preferences here.', 'Pausiert: Elementor ist nicht aktiv. Du kannst deine Einstellungen hier vorbereiten.' );
+        } elseif ( class_exists( 'DDW_PE_Comfort', false ) && DDW_PE_Comfort::is_paused() ) {
+            $state = self::text( 'Paused for this login', 'Für diese Anmeldung pausiert' );
         } elseif ( ! $this->options()['cleanup'] ) {
             $state = self::text( 'Advertising cleanup is off. Optional controls follow their own settings.', 'Werbebereinigung ist ausgeschaltet. Optionale Funktionen folgen ihren eigenen Einstellungen.' );
         } else {
@@ -529,7 +532,8 @@ JS;
         $this->compatibility_status();
         echo '<form id="ddw-pe-settings-form" action="options.php" method="post" data-ddw-pe-tracking-workaround="1">';
         settings_fields( 'ddw_purify_elementor' );
-        echo '<fieldset>';
+        echo '<fieldset><legend class="screen-reader-text">' . esc_html( self::text( 'Website cleanup settings', 'Bereinigungseinstellungen der Website' ) ) . '</legend>';
+        echo '<p><label for="ddw-pe-preset">' . esc_html( self::text( 'Choose a starting profile:', 'Ausgangsprofil wählen:' ) ) . '</label> <select id="ddw-pe-preset"><option value="">' . esc_html( self::text( 'Keep current choices', 'Aktuelle Auswahl beibehalten' ) ) . '</option><option value="gentle">' . esc_html( self::text( 'Gentle', 'Zurückhaltend' ) ) . '</option><option value="focused">' . esc_html( self::text( 'Thorough cleanup', 'Konsequent aufräumen' ) ) . '</option></select> <button type="button" class="button" id="ddw-pe-apply-preset">' . esc_html( self::text( 'Apply to this form', 'In dieses Formular übernehmen' ) ) . '</button></p><p class="description">' . esc_html( self::text( 'Profiles only fill the website checkboxes below. Nothing changes until you save; personal preferences stay untouched.', 'Profile setzen nur die folgenden Website-Kontrollkästchen. Erst Speichern übernimmt die Auswahl; persönliche Vorlieben bleiben unverändert.' ) ) . '</p>';
         foreach ( $labels as $key => $label ) {
             echo '<input type="hidden" name="' . esc_attr( self::OPTION . '[' . $key . ']' ) . '" value="0"><p><label><input type="checkbox" name="' . esc_attr( self::OPTION . '[' . $key . ']' ) . '" value="1" ' . checked( $o[ $key ], true, false ) . '> ' . esc_html( $label ) . '</label></p>';
         }
@@ -537,6 +541,7 @@ JS;
         echo '</fieldset>';
         submit_button();
         echo '</form><p>' . esc_html( self::text( 'Atomic/V4 promotions and third-party offers are only partially covered. Technical, license and error notices remain intact.', 'Atomic-/V4-Werbeflächen und Drittanbieterangebote werden nur teilweise abgedeckt. Technische, Lizenz- und Fehlermeldungen bleiben erhalten.' ) ) . '</p>';
+        if ( class_exists( 'DDW_PE_Comfort', false ) ) { DDW_PE_Comfort::settings_panel(); }
         echo '<footer class="ddw-pe-footer" aria-label="' . esc_attr( self::text( 'Plugin information', 'Plugininformationen' ) ) . '"><div><strong>Purify Elementor</strong> · ' . esc_html( self::text( 'Version', 'Version' ) ) . ' ' . esc_html( self::VERSION ) . ' · <a href="https://github.com/deckerweb/purify-elementor/blob/main/CHANGELOG.' . ( 0 === strpos( self::locale(), 'de' ) ? 'de' : 'en' ) . '.txt" class="button-link" id="ddw-pe-history" aria-controls="ddw-pe-dialog" aria-haspopup="dialog">' . esc_html( self::text( 'Changelog', 'Änderungsverlauf' ) ) . '</a> · <a href="https://github.com/deckerweb/purify-elementor/blob/main/' . ( 0 === strpos( self::locale(), 'de' ) ? 'README.de.md' : 'README.md' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html( self::text( 'Documentation', 'Dokumentation' ) ) . '</a><p>' . esc_html( self::text( 'A calmer Elementor workspace.', 'Eine ruhigere Elementor-Oberfläche.' ) ) . '</p></div><div>';
         DDW_PE_Admin_Links::footer();
         echo '</div></footer>';

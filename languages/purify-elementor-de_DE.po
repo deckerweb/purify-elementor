@@ -70,6 +70,9 @@ msgstr "Eine andere Komponente hat die Anfrage unterbrochen. Falls Git Updater a
 msgid "Another updater provides a different release. Refresh updates before continuing."
 msgstr "Ein anderer Updater bietet einen abweichenden Release an. Bitte die Updateinformationen vor dem Fortfahren aktualisieren."
 
+msgid "Apply to this form"
+msgstr "In dieses Formular übernehmen"
+
 msgid "Apr"
 msgstr "Apr"
 
@@ -157,8 +160,14 @@ msgstr "Status wird geprüft…"
 msgid "Checksum verification"
 msgstr "Prüfsummenprüfung"
 
+msgid "Choose a starting profile:"
+msgstr "Ausgangsprofil wählen:"
+
 msgid "Cleanup"
 msgstr "Bereinigung"
+
+msgid "Cleanup is paused for this login."
+msgstr "Die Bereinigung pausiert für diese Anmeldung."
 
 msgid "Cleanup is paused unless an audited Elementor version (4.3.3 or 4.3.4) is active. Settings remain available."
 msgstr "Die Bereinigung pausiert, sofern keine geprüfte Elementor-Version (4.3.3 oder 4.3.4) aktiv ist. Einstellungen bleiben verfügbar."
@@ -171,6 +180,12 @@ msgstr "Schließen"
 
 msgid "Commerce"
 msgstr "Commerce"
+
+msgid "Compact widget overview"
+msgstr "Kompakte Widgetübersicht"
+
+msgid "Compare without cleanup"
+msgstr "Ohne Bereinigung vergleichen"
 
 msgid "Compatibility"
 msgstr "Kompatibilität"
@@ -190,6 +205,9 @@ msgstr "Kopiert."
 msgid "Copy diagnostic information"
 msgstr "Diagnoseinformationen kopieren"
 
+msgid "Copy information"
+msgstr "Informationen kopieren"
+
 msgid "Could not access the update filesystem."
 msgstr "Auf das Dateisystem für das Update konnte nicht zugegriffen werden."
 
@@ -198,6 +216,9 @@ msgstr "Die Datei für den Update-Download konnte nicht erstellt werden."
 
 msgid "Could not prepare the GitHub release package."
 msgstr "Das GitHub-Release-Paket konnte nicht vorbereitet werden."
+
+msgid "Current login pause:"
+msgstr "Pause dieser Anmeldung:"
 
 msgid "Dec"
 msgstr "Dez"
@@ -208,11 +229,20 @@ msgstr "Dezember"
 msgid "Delete Library settings when removing the last host plugin"
 msgstr "Library-Einstellungen beim Entfernen des letzten Host-Plugins ebenfalls löschen"
 
+msgid "Dependency unavailable"
+msgstr "Abhängigkeit nicht verfügbar"
+
 msgid "Details & requirements"
 msgstr "Details & Voraussetzungen"
 
+msgid "Detected"
+msgstr "Erkannt"
+
 msgid "Detected; version unavailable"
 msgstr "Erkannt; Version nicht verfügbar"
+
+msgid "Diagnostic information"
+msgstr "Diagnoseinformationen"
 
 msgid "Disable Elementor AI through its user preference at runtime"
 msgstr "Elementor AI über seine Nutzereinstellung zur Laufzeit deaktivieren"
@@ -234,6 +264,9 @@ msgstr "Dokumentation"
 
 msgid "Done. The plugin is active."
 msgstr "Erledigt. Das Plugin ist aktiv."
+
+msgid "Editor and remote template targets are not present on this settings page. Their absence here is not a compatibility failure."
+msgstr "Editor-Ziele und Remote-Vorlagen sind auf dieser Einstellungsseite nicht vorhanden. Ihr Fehlen an dieser Stelle bedeutet keinen Kompatibilitätsfehler."
 
 msgid "Elementor is currently inactive. Cleanup will start when it is active."
 msgstr "Elementor ist derzeit inaktiv. Die Bereinigung greift, sobald es aktiv ist."
@@ -274,6 +307,9 @@ msgstr "Fr"
 msgid "Friday"
 msgstr "Freitag"
 
+msgid "Gentle"
+msgstr "Zurückhaltend"
+
 msgid "Git Updater is active. If a deckerweb installation or update fails, temporarily deactivate Git Updater and retry. Reactivate it afterwards if other plugins or themes need it. Only leave it disabled when those extensions have another reliable update provider."
 msgstr "Git Updater ist aktiv. Wenn eine deckerweb-Installation oder ein Update fehlschlägt, deaktiviere Git Updater vorübergehend und versuche es erneut. Aktiviere ihn danach wieder, wenn andere Plugins oder Themes ihn benötigen. Lass ihn nur dauerhaft deaktiviert, wenn diese Erweiterungen einen anderen zuverlässigen Updateweg besitzen."
 
@@ -295,11 +331,17 @@ msgstr "Geprüfte Werbung und Upgrade-Links ausblenden"
 msgid "Hide catalog"
 msgstr "Katalog ausblenden"
 
+msgid "Hide clearly paid remote templates in my library view"
+msgstr "Eindeutig kostenpflichtige Remote-Vorlagen in meiner Bibliotheksansicht ausblenden"
+
 msgid "Hide dashboard news"
 msgstr "Dashboard-News ausblenden"
 
 msgid "Hide locked promotional widgets in the V3 panel"
 msgstr "Gesperrte Werbe-Widgets im V3-Panel ausblenden"
+
+msgid "Hide paid templates"
+msgstr "Kostenpflichtige Vorlagen ausblenden"
 
 msgid "Hide the entire Elementor dashboard widget"
 msgstr "Gesamtes Elementor-Dashboard-Widget ausblenden"
@@ -412,6 +454,9 @@ msgstr "Ungültige Plugin-Serie."
 msgid "Invalid private download limits."
 msgstr "Ungültige Grenzen für private Downloads."
 
+msgid "Invalid request."
+msgstr "Ungültige Anfrage."
+
 msgid "Invalid sort order."
 msgstr "Ungültige Sortierung."
 
@@ -442,6 +487,9 @@ msgstr "Jun"
 msgid "June"
 msgstr "Juni"
 
+msgid "Keep current choices"
+msgstr "Aktuelle Auswahl beibehalten"
+
 msgid "Last successful check: "
 msgstr "Zuletzt erfolgreich geprüft: "
 
@@ -456,6 +504,15 @@ msgstr "Library-Einstellungen"
 
 msgid "Library settings saved."
 msgstr "Library-Einstellungen gespeichert."
+
+msgid "Local information only. No site address, user details, login tokens or content are included or sent anywhere."
+msgstr "Ausschließlich lokale Informationen. Website-Adresse, Nutzerdaten, Anmeldetoken und Inhalte werden weder aufgenommen noch übertragen."
+
+msgid "Local support information"
+msgstr "Lokale Supportinformationen"
+
+msgid "Local, cloud and unclassified templates remain visible. A free account may still be required."
+msgstr "Lokale Vorlagen, Cloud-Vorlagen und nicht eindeutig eingestufte Vorlagen bleiben sichtbar. Ein kostenloses Konto kann weiterhin erforderlich sein."
 
 msgid "Manage Content"
 msgstr "Inhalte verwalten"
@@ -493,6 +550,9 @@ msgstr "Mehr von deckerweb"
 msgid "Multisite"
 msgstr "Multisite"
 
+msgid "My editor preferences"
+msgstr "Meine Editor-Vorlieben"
+
 msgid "Name A–Z"
 msgstr "Name A–Z"
 
@@ -517,11 +577,20 @@ msgstr "Newsletter"
 msgid "No approved plugins match this selection."
 msgstr "Keine freigegebenen Plugins passen zu dieser Auswahl."
 
+msgid "No clearly free templates are visible in these results. Turn off the filter to see all results."
+msgstr "In diesen Ergebnissen sind keine eindeutig kostenlosen Vorlagen sichtbar. Den Filter ausschalten, um alle Ergebnisse zu sehen."
+
 msgid "No update reported."
 msgstr "Kein Update gemeldet."
 
+msgid "No version allowlist is used. Missing individual targets never disable the other cleanup rules."
+msgstr "Es gibt keine Versionsfreigabeliste. Fehlende einzelne Ziele schalten die übrigen Bereinigungsregeln nicht ab."
+
 msgid "Not active"
 msgstr "Nicht aktiv"
+
+msgid "Not inspected on this page"
+msgstr "Auf dieser Seite nicht geprüft"
 
 msgid "Not installed"
 msgstr "Nicht installiert"
@@ -541,6 +610,9 @@ msgstr "Okt"
 msgid "October"
 msgstr "Oktober"
 
+msgid "Off"
+msgstr "Aus"
+
 msgid "Off by default. Applies only when no other host is installed, including inactive hosts. Removes Library settings, installation records and introduction status. Installed plugins, their content and other plugin settings remain unchanged. Network data is shared across sites."
 msgstr "Standardmäßig ausgeschaltet. Gilt nur, wenn kein weiterer Host installiert ist, auch kein deaktivierter. Entfernt Library-Einstellungen, Installationszuordnung und den Status des Einführungshinweises. Installierte Plugins, deren Inhalte und Einstellungen anderer Plugins bleiben erhalten. Netzwerkdaten werden gemeinsam von den Websites genutzt."
 
@@ -552,6 +624,9 @@ msgstr "Nur HTTPS auf raw.githubusercontent.com/deckerweb. Der Server sieht die 
 
 msgid "Only approved releases"
 msgstr "Nur freigegebene Releases"
+
+msgid "Only for you on this website. Local and cloud templates and entries with unknown access requirements stay visible. A free Elementor account may still be required."
+msgstr "Nur für dich auf dieser Website. Lokale Vorlagen, Cloud-Vorlagen und Einträge mit unbekannten Zugriffsvoraussetzungen bleiben sichtbar. Ein kostenloses Elementor-Konto kann weiterhin erforderlich sein."
 
 msgid "Open catalog"
 msgstr "Katalog öffnen"
@@ -568,6 +643,15 @@ msgstr "Eine POST-Anfrage ist erforderlich."
 msgid "Package download"
 msgstr "Paketdownload"
 
+msgid "Pause all Purify adjustments for this login for 15 minutes. Other users and website settings are unaffected. The next page load resumes automatically after expiry; save before reloading an existing editor tab."
+msgstr "Alle Purify-Anpassungen für diese Anmeldung 15 Minuten pausieren. Andere Nutzer und Website-Einstellungen bleiben unverändert. Nach Ablauf setzt der nächste Seitenaufruf die Bereinigung automatisch fort; vor dem Neuladen eines offenen Editor-Tabs bitte Änderungen speichern."
+
+msgid "Pause for 15 minutes"
+msgstr "Für 15 Minuten pausieren"
+
+msgid "Paused for this login"
+msgstr "Für diese Anmeldung pausiert"
+
 msgid "Paused: Elementor is not active."
 msgstr "Pausiert: Elementor ist nicht aktiv."
 
@@ -582,6 +666,9 @@ msgstr "Zugriff verweigert."
 
 msgid "Permission denied. Reload the page and check your permissions."
 msgstr "Zugriff verweigert. Lade die Seite neu und prüfe deine Berechtigungen."
+
+msgid "Personal preferences saved."
+msgstr "Persönliche Vorlieben gespeichert."
 
 msgid "Planned: "
 msgstr "Geplant: "
@@ -613,8 +700,17 @@ msgstr "Pro 4.3.1/4.3.2: ausschließlich Quellprüfung und Tests der Schutzlogik
 msgid "Product website"
 msgstr "Produktwebsite"
 
+msgid "Profiles only fill the website checkboxes below. Nothing changes until you save; personal preferences stay untouched."
+msgstr "Profile setzen nur die folgenden Website-Kontrollkästchen. Erst Speichern übernimmt die Auswahl; persönliche Vorlieben bleiben unverändert."
+
 msgid "Public catalog callbacks require both providers and cannot be used in private mode."
 msgstr "Öffentliche Katalog-Callbacks benötigen beide Anbieter und können nicht im Private-Modus verwendet werden."
+
+msgid "Purify is paused for this login."
+msgstr "Purify pausiert für diese Anmeldung."
+
+msgid "Purify: paused"
+msgstr "Purify: pausiert"
 
 msgid "Recently updated"
 msgstr "Zuletzt aktualisiert"
@@ -658,6 +754,12 @@ msgstr "Filter zurücksetzen"
 msgid "Reset view"
 msgstr "Ansicht zurücksetzen"
 
+msgid "Resume cleanup"
+msgstr "Bereinigung fortsetzen"
+
+msgid "Resume cleanup now"
+msgstr "Bereinigung jetzt fortsetzen"
+
 msgid "Retrieve approved catalog updates online"
 msgstr "Katalogfreigaben online aktualisieren"
 
@@ -670,8 +772,14 @@ msgstr "Sa"
 msgid "Saturday"
 msgstr "Samstag"
 
+msgid "Save my preferences"
+msgstr "Meine Vorlieben speichern"
+
 msgid "Save settings"
 msgstr "Einstellungen speichern"
+
+msgid "Save these personal choices with Update Profile. Existing editor tabs need a reload."
+msgstr "Diese persönlichen Optionen werden mit „Profil aktualisieren“ gespeichert. Bereits geöffnete Editor-Tabs müssen neu geladen werden."
 
 msgid "Scripts"
 msgstr "Scripte"
@@ -681,6 +789,9 @@ msgstr "Diesen Katalog durchsuchen"
 
 msgid "See the release on GitHub."
 msgstr "Sieh dir den Release auf GitHub an."
+
+msgid "Select and copy the information manually."
+msgstr "Informationen bitte markieren und manuell kopieren."
 
 msgid "Select and copy the text."
 msgstr "Text markieren und kopieren."
@@ -708,6 +819,9 @@ msgstr "Shop"
 
 msgid "Show deckerweb under Add Plugins"
 msgstr "deckerweb unter „Plugins hinzufügen“ anzeigen"
+
+msgid "Show diagnostic information"
+msgstr "Diagnoseinformationen anzeigen"
 
 msgid "Show the Elementor Home submenu"
 msgstr "Elementor-Untermenü Home anzeigen"
@@ -811,6 +925,12 @@ msgstr "Das Paket hat die Archiv- oder Plugin-Identitätsprüfung nicht bestande
 msgid "The package does not match the approved checksum. Installation was stopped."
 msgstr "Das Paket entspricht nicht der freigegebenen Prüfsumme. Die Installation wurde gestoppt."
 
+msgid "The pause affects only this login for 15 minutes; website settings and other users stay unchanged."
+msgstr "Die Pause gilt nur für diese Anmeldung und für 15 Minuten; Website-Einstellungen und andere Nutzer bleiben unverändert."
+
+msgid "The pause has ended. Save your changes, then reload to restore cleanup."
+msgstr "Die Pause ist beendet. Änderungen speichern und anschließend neu laden, um die Bereinigung fortzusetzen."
+
 msgid "The plugin must be installed in a stable slug directory."
 msgstr "Das Plugin muss in einem Verzeichnis mit einem festen Slug installiert sein."
 
@@ -883,6 +1003,9 @@ msgstr "Dieses Release ist nicht mehr freigegeben."
 msgid "This release is not approved."
 msgstr "Dieses Release ist nicht freigegeben."
 
+msgid "Thorough cleanup"
+msgstr "Konsequent aufräumen"
+
 msgid "Thu"
 msgstr "Do"
 
@@ -951,6 +1074,9 @@ msgstr "Plugins ansehen"
 
 msgid "Visibility"
 msgstr "Sichtbarkeit"
+
+msgid "Website cleanup settings"
+msgstr "Bereinigungseinstellungen der Website"
 
 msgid "Wed"
 msgstr "Mi"

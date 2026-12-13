@@ -32,3 +32,9 @@
 .ddw-pe-compatibility dt{font-weight:600}
 .ddw-pe-compatibility dd{margin:3px 0 0;overflow-wrap:anywhere}
 .ddw-pe-compatibility .description{margin:10px 0 0}
+
+.ddw-pe-comfort{margin:24px 0;padding-top:18px;border-top:1px solid #dcdcde}
+.ddw-pe-comfort .description{max-width:760px}
+#ddw-pe-diagnostic summary{cursor:pointer;font-weight:600;margin:12px 0}
+#ddw-pe-diagnostic-text{width:100%;max-width:900px;font-family:monospace;font-size:12px;line-height:1.55}
+#ddw-pe-preset{max-width:100%;vertical-align:baseline}

@@ -39,6 +39,8 @@ require_once __DIR__ . '/includes/host-translations.php';
 require_once __DIR__ . '/includes/core.php';
 require_once __DIR__ . '/includes/changelog.php';
 require_once __DIR__ . '/includes/admin-links.php';
+require_once __DIR__ . '/includes/comfort.php';
+DDW_PE_Comfort::register();
 if ( is_admin() ) { DDW_PE_Admin_Links::register(); }
 require_once __DIR__ . '/includes/integrations.php';
 require_once __DIR__ . '/includes/update-validation.php';

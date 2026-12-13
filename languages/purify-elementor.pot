@@ -70,6 +70,9 @@ msgstr ""
 msgid "Another updater provides a different release. Refresh updates before continuing."
 msgstr ""
 
+msgid "Apply to this form"
+msgstr ""
+
 msgid "Apr"
 msgstr ""
 
@@ -157,7 +160,13 @@ msgstr ""
 msgid "Checksum verification"
 msgstr ""
 
+msgid "Choose a starting profile:"
+msgstr ""
+
 msgid "Cleanup"
+msgstr ""
+
+msgid "Cleanup is paused for this login."
 msgstr ""
 
 msgid "Cleanup is paused unless an audited Elementor version (4.3.3 or 4.3.4) is active. Settings remain available."
@@ -170,6 +179,12 @@ msgid "Close"
 msgstr ""
 
 msgid "Commerce"
+msgstr ""
+
+msgid "Compact widget overview"
+msgstr ""
+
+msgid "Compare without cleanup"
 msgstr ""
 
 msgid "Compatibility"
@@ -190,6 +205,9 @@ msgstr ""
 msgid "Copy diagnostic information"
 msgstr ""
 
+msgid "Copy information"
+msgstr ""
+
 msgid "Could not access the update filesystem."
 msgstr ""
 
@@ -197,6 +215,9 @@ msgid "Could not create the update download file."
 msgstr ""
 
 msgid "Could not prepare the GitHub release package."
+msgstr ""
+
+msgid "Current login pause:"
 msgstr ""
 
 msgid "Dec"
@@ -208,10 +229,19 @@ msgstr ""
 msgid "Delete Library settings when removing the last host plugin"
 msgstr ""
 
+msgid "Dependency unavailable"
+msgstr ""
+
 msgid "Details & requirements"
 msgstr ""
 
+msgid "Detected"
+msgstr ""
+
 msgid "Detected; version unavailable"
+msgstr ""
+
+msgid "Diagnostic information"
 msgstr ""
 
 msgid "Disable Elementor AI through its user preference at runtime"
@@ -233,6 +263,9 @@ msgid "Documentation"
 msgstr ""
 
 msgid "Done. The plugin is active."
+msgstr ""
+
+msgid "Editor and remote template targets are not present on this settings page. Their absence here is not a compatibility failure."
 msgstr ""
 
 msgid "Elementor is currently inactive. Cleanup will start when it is active."
@@ -274,6 +307,9 @@ msgstr ""
 msgid "Friday"
 msgstr ""
 
+msgid "Gentle"
+msgstr ""
+
 msgid "Git Updater is active. If a deckerweb installation or update fails, temporarily deactivate Git Updater and retry. Reactivate it afterwards if other plugins or themes need it. Only leave it disabled when those extensions have another reliable update provider."
 msgstr ""
 
@@ -295,10 +331,16 @@ msgstr ""
 msgid "Hide catalog"
 msgstr ""
 
+msgid "Hide clearly paid remote templates in my library view"
+msgstr ""
+
 msgid "Hide dashboard news"
 msgstr ""
 
 msgid "Hide locked promotional widgets in the V3 panel"
+msgstr ""
+
+msgid "Hide paid templates"
 msgstr ""
 
 msgid "Hide the entire Elementor dashboard widget"
@@ -412,6 +454,9 @@ msgstr ""
 msgid "Invalid private download limits."
 msgstr ""
 
+msgid "Invalid request."
+msgstr ""
+
 msgid "Invalid sort order."
 msgstr ""
 
@@ -442,6 +487,9 @@ msgstr ""
 msgid "June"
 msgstr ""
 
+msgid "Keep current choices"
+msgstr ""
+
 msgid "Last successful check: "
 msgstr ""
 
@@ -455,6 +503,15 @@ msgid "Library settings"
 msgstr ""
 
 msgid "Library settings saved."
+msgstr ""
+
+msgid "Local information only. No site address, user details, login tokens or content are included or sent anywhere."
+msgstr ""
+
+msgid "Local support information"
+msgstr ""
+
+msgid "Local, cloud and unclassified templates remain visible. A free account may still be required."
 msgstr ""
 
 msgid "Manage Content"
@@ -493,6 +550,9 @@ msgstr ""
 msgid "Multisite"
 msgstr ""
 
+msgid "My editor preferences"
+msgstr ""
+
 msgid "Name A–Z"
 msgstr ""
 
@@ -517,10 +577,19 @@ msgstr ""
 msgid "No approved plugins match this selection."
 msgstr ""
 
+msgid "No clearly free templates are visible in these results. Turn off the filter to see all results."
+msgstr ""
+
 msgid "No update reported."
 msgstr ""
 
+msgid "No version allowlist is used. Missing individual targets never disable the other cleanup rules."
+msgstr ""
+
 msgid "Not active"
+msgstr ""
+
+msgid "Not inspected on this page"
 msgstr ""
 
 msgid "Not installed"
@@ -541,6 +610,9 @@ msgstr ""
 msgid "October"
 msgstr ""
 
+msgid "Off"
+msgstr ""
+
 msgid "Off by default. Applies only when no other host is installed, including inactive hosts. Removes Library settings, installation records and introduction status. Installed plugins, their content and other plugin settings remain unchanged. Network data is shared across sites."
 msgstr ""
 
@@ -551,6 +623,9 @@ msgid "Only HTTPS on raw.githubusercontent.com/deckerweb. The server receives th
 msgstr ""
 
 msgid "Only approved releases"
+msgstr ""
+
+msgid "Only for you on this website. Local and cloud templates and entries with unknown access requirements stay visible. A free Elementor account may still be required."
 msgstr ""
 
 msgid "Open catalog"
@@ -568,6 +643,15 @@ msgstr ""
 msgid "Package download"
 msgstr ""
 
+msgid "Pause all Purify adjustments for this login for 15 minutes. Other users and website settings are unaffected. The next page load resumes automatically after expiry; save before reloading an existing editor tab."
+msgstr ""
+
+msgid "Pause for 15 minutes"
+msgstr ""
+
+msgid "Paused for this login"
+msgstr ""
+
 msgid "Paused: Elementor is not active."
 msgstr ""
 
@@ -581,6 +665,9 @@ msgid "Permission denied."
 msgstr ""
 
 msgid "Permission denied. Reload the page and check your permissions."
+msgstr ""
+
+msgid "Personal preferences saved."
 msgstr ""
 
 msgid "Planned: "
@@ -613,7 +700,16 @@ msgstr ""
 msgid "Product website"
 msgstr ""
 
+msgid "Profiles only fill the website checkboxes below. Nothing changes until you save; personal preferences stay untouched."
+msgstr ""
+
 msgid "Public catalog callbacks require both providers and cannot be used in private mode."
+msgstr ""
+
+msgid "Purify is paused for this login."
+msgstr ""
+
+msgid "Purify: paused"
 msgstr ""
 
 msgid "Recently updated"
@@ -658,6 +754,12 @@ msgstr ""
 msgid "Reset view"
 msgstr ""
 
+msgid "Resume cleanup"
+msgstr ""
+
+msgid "Resume cleanup now"
+msgstr ""
+
 msgid "Retrieve approved catalog updates online"
 msgstr ""
 
@@ -670,7 +772,13 @@ msgstr ""
 msgid "Saturday"
 msgstr ""
 
+msgid "Save my preferences"
+msgstr ""
+
 msgid "Save settings"
+msgstr ""
+
+msgid "Save these personal choices with Update Profile. Existing editor tabs need a reload."
 msgstr ""
 
 msgid "Scripts"
@@ -680,6 +788,9 @@ msgid "Search this catalog"
 msgstr ""
 
 msgid "See the release on GitHub."
+msgstr ""
+
+msgid "Select and copy the information manually."
 msgstr ""
 
 msgid "Select and copy the text."
@@ -707,6 +818,9 @@ msgid "Shop"
 msgstr ""
 
 msgid "Show deckerweb under Add Plugins"
+msgstr ""
+
+msgid "Show diagnostic information"
 msgstr ""
 
 msgid "Show the Elementor Home submenu"
@@ -811,6 +925,12 @@ msgstr ""
 msgid "The package does not match the approved checksum. Installation was stopped."
 msgstr ""
 
+msgid "The pause affects only this login for 15 minutes; website settings and other users stay unchanged."
+msgstr ""
+
+msgid "The pause has ended. Save your changes, then reload to restore cleanup."
+msgstr ""
+
 msgid "The plugin must be installed in a stable slug directory."
 msgstr ""
 
@@ -883,6 +1003,9 @@ msgstr ""
 msgid "This release is not approved."
 msgstr ""
 
+msgid "Thorough cleanup"
+msgstr ""
+
 msgid "Thu"
 msgstr ""
 
@@ -950,6 +1073,9 @@ msgid "View plugins"
 msgstr ""
 
 msgid "Visibility"
+msgstr ""
+
+msgid "Website cleanup settings"
 msgstr ""
 
 msgid "Wed"

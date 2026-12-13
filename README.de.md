@@ -38,6 +38,16 @@ Plugin-ZIP unter Plugins → Neues Plugin hinzufügen → Plugin hochladen insta
 
 Mit Elementor Free werden geprüfte Pro-Menüeinträge und globale Widget-Werbung ausgeblendet. Globale Farben und Schriften bleiben nutzbar. Bei geladenem Pro bleiben Pro-Einstiege erhalten. Direkte Links öffnen gespeicherte Templates, ein neues Template, Einstellungen und Element-Manager; die Elementor-Berechtigungen gelten weiterhin. Bei aktivierter Werbebereinigung werden geprüfte Angie-Installationshinweise, leere Custom-Widget-Werbung, der Struktur-Upgrade-Footer und MCP-Upgrade-Werbung ausgeblendet. Aktive Angie-Werkzeuge, befüllte Custom-Widget-Kategorien und kostenlose MCP-Funktionen bleiben verfügbar. Ein kompakter Status zeigt erkannte Versionen und aktive, pausierte oder ausgeschaltete Bereinigung.
 
+### Persönlicher Editor-Komfort
+
+Website-Administratoren können ein zurückhaltendes oder konsequentes Ausgangsprofil wählen, anschließend die normalen Kontrollkästchen anpassen und speichern. Vor dem Speichern ändert ein Profil nichts.
+
+„Meine Editor-Vorlieben“ bietet eine kompakte klassische Widgetübersicht und einen optionalen Filter für kostenpflichtige Vorlagen. Beide sind zunächst ausgeschaltet und gelten nur für den aktuellen Nutzer auf dieser Website. Andere Redakteure speichern dieselben persönlichen Optionen unter Benutzer → Profil → Purify Elementor. Bereits geöffnete Editor-Tabs müssen neu geladen werden. Die klassische Vorlagenbibliothek bietet einen Schalter, um wieder alle Vorlagen anzuzeigen. Nur eindeutig kostenpflichtige Remote-Einträge werden ausgeblendet; lokale Vorlagen, Cloud-Vorlagen und nicht eindeutig eingestufte Einträge bleiben sichtbar. Ein kostenloses Elementor-Konto kann weiterhin nötig sein. Atomic-/V4-spezifische Ansichten werden von diesen Werkzeugen für die klassische Oberfläche nicht abgedeckt.
+
+Alle Purify-Anpassungen lassen sich auf der Einstellungsseite oder im eigenen Profil für die aktuelle Anmeldung 15 Minuten pausieren. Website-Einstellungen und andere Nutzer bleiben unverändert. Ein signierter HttpOnly-Cookie bindet die Pause an Website und Anmeldung, läuft automatisch ab und wird nicht in der Datenbank gespeichert. Danach setzt der nächste Seitenaufruf die Bereinigung fort; offene Editor-Tabs werden nie automatisch neu geladen. Vor dem Neuladen bitte Änderungen speichern.
+
+Auf der Einstellungsseite lassen sich lokale Supportinformationen öffnen und kopieren. Versionen und aktive Optionen sind enthalten; Website-Adressen, Nutzerdaten, Anmeldetoken und Inhalte fehlen. „Auf dieser Seite nicht geprüft“ kennzeichnet eine konkrete Prüfgrenze und keinen fehlgeschlagenen Kompatibilitätstest. Es erfolgt keine Übertragung an einen externen Dienst. Ist kein Zwischenablagezugriff möglich, den Text markieren und manuell kopieren.
+
 ## Grenzen
 
 Die Bereinigung arbeitet mit passenden Elementor-Hooks und eindeutig zugeordneten Werbeelementen. Neue Elementor-Versionen schalten sie nicht pauschal ab; fehlende Einzelziele werden übersprungen. Atomic-/V4- und Drittanbieter-Werbung wird nicht vollständig abgedeckt. Technische, Lizenz- und Sicherheitsmeldungen sowie nutzbare Werkzeuge bleiben erhalten. Pro4.3.1/4.3.2 wurden ausschließlich anhand ihrer Quellen und der Schutzlogik geprüft, nicht vollständig auf einer realen Pro-Website.
@@ -54,9 +64,13 @@ Release-Metadaten und ausgewählte Update-ZIPs werden bei GitHub abgefragt. Die 
 
 Die acht Purify-Einstellungen gelten je Website, auch in Multisite. Deaktivierung und Deinstallation erhalten sie. Deinstallation entfernt den Host-Updatecache und ruft die gemeinsame Library-Bereinigung auf; andere installierte Hosts schützen gemeinsame Daten auch bei Deaktivierung. Library-Einstellungen bleiben ohne ihre separate Löschoption erhalten. Elementor-Daten und über den Katalog installierte Plugins bleiben erhalten.
 
+Persönliche Komfortoptionen werden je Nutzer und Website gespeichert und bleiben nach Deaktivierung und Deinstallation erhalten. Die vorübergehende Vergleichspause nutzt ausschließlich einen kurzlebigen signierten Cookie und benötigt keine geplante Bereinigung.
+
 ## Snippet
 
 Das ausdrücklich freigegebene eigenständige Snippet nutzt dieselbe Bereinigungsengine. Im PHP-Snippet-Manager überall ausführen und nur eine Variante aktivieren. Home und das gesamte Dashboard-Widget sind standardmäßig verborgen. Konfiguration erfolgt im Code statt auf einer Einstellungsseite; Library und Updater fehlen. Sein deutscher Fallback funktioniert ohne Plugin-Sprachdateien; die Ladezeit hängt vom Manager ab.
+
+Persönliche Komfortwerkzeuge, Profile und Supportinformationen benötigen das Plugin; sie sind im erzeugten eigenständigen Bereinigungs-Snippet nicht enthalten.
 
 ## FAQ
 
@@ -74,7 +88,7 @@ Nein. Pro-Widgets, Inhalte und Lizenzdaten bleiben erhalten. Geprüfte Pro-Einst
 
 **Was passiert bei Deaktivierung oder Deinstallation?**
 
-Purify-Einstellungen und Elementor-Daten bleiben erhalten. Nur temporäre Host-/Komponentendaten werden entsprechend ihrer Zuständigkeit bereinigt.
+Website-Einstellungen, persönliche Editor-Vorlieben und Elementor-Daten bleiben erhalten. Die Vergleichspause läuft mit ihrem kurzlebigen Cookie automatisch ab. Nur temporäre Host-/Komponentendaten werden entsprechend ihrer Zuständigkeit bereinigt.
 
 **Werden alle Elementor-Versionen und Multisite unterstützt?**
 
@@ -86,6 +100,10 @@ Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele
 
 ### 1.2.0 · 13. Dezember 2026
 
+- **Neu:** Purify für die aktuelle Anmeldung 15 Minuten pausieren, ohne Website-Einstellungen zu ändern.
+- **Neu:** Lokale Supportinformationen ohne Website-Adressen, Nutzerdaten oder Inhalte kopieren.
+- **Neu:** Zurückhaltende oder konsequente Bereinigungsprofile als anpassbare Ausgangspunkte verwenden.
+- **Neu:** Persönlich eine kompakte Widgetübersicht wählen und eindeutig kostenpflichtige Remote-Vorlagen in der klassischen Bibliotheksansicht ausblenden.
 - **Verbessert:** Die Bereinigung bleibt nach Elementor-Updates aktiv und überspringt nur nicht mehr vorhandene Werbeziele.
 - **Verbessert:** Website-Einstellungen lassen sich auch bei inaktivem Elementor vorbereiten.
 - **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
