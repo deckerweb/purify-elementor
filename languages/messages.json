@@ -1262,5 +1262,25 @@
   "2026-11-09": {
     "de_DE": "9. November 2026",
     "de_DE_formal": "9. November 2026"
+  },
+  "Paused: Elementor is not active. You can prepare your preferences here.": {
+    "de_DE": "Pausiert: Elementor ist nicht aktiv. Du kannst deine Einstellungen hier vorbereiten.",
+    "de_DE_formal": "Pausiert: Elementor ist nicht aktiv. Sie können Ihre Einstellungen hier vorbereiten."
+  },
+  "Cleanup stays enabled across Elementor updates. Only matching promotional targets are changed; missing targets are skipped.": {
+    "de_DE": "Die Bereinigung bleibt nach Elementor-Updates aktiv. Nur passende Werbeelemente werden verändert; fehlende Ziele werden übersprungen.",
+    "de_DE_formal": "Die Bereinigung bleibt nach Elementor-Updates aktiv. Nur passende Werbeelemente werden verändert; fehlende Ziele werden übersprungen."
+  },
+  "View details": {
+    "de_DE": "Details anzeigen",
+    "de_DE_formal": "Details anzeigen"
+  },
+  "Newsletter": {
+    "de_DE": "Newsletter",
+    "de_DE_formal": "Newsletter"
+  },
+  "GitHub repository": {
+    "de_DE": "GitHub-Repository",
+    "de_DE_formal": "GitHub-Repository"
   }
 }

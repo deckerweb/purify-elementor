@@ -1,6 +1,9 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8\n"
 
+msgid "%1$s of %2$s plugins"
+msgstr ""
+
 msgid "%s is installed but inactive. Activate it first."
 msgstr ""
 
@@ -11,6 +14,9 @@ msgid "%s must be network activated first."
 msgstr ""
 
 msgid "%s supports activation per site only."
+msgstr ""
+
+msgid "2026-11-09"
 msgstr ""
 
 msgid "A calmer Elementor workspace."
@@ -76,6 +82,9 @@ msgstr ""
 msgid "Archive symlinks are not permitted."
 msgstr ""
 
+msgid "Archive verification"
+msgstr ""
+
 msgid "As of "
 msgstr ""
 
@@ -118,7 +127,19 @@ msgstr ""
 msgid "Catalog URL"
 msgstr ""
 
+msgid "Catalog approval"
+msgstr ""
+
+msgid "Catalog diagnostics require a public catalog provider."
+msgstr ""
+
 msgid "Catalog refreshed."
+msgstr ""
+
+msgid "Catalog retrieval does not limit updates of installed plugins. Those use their normal WordPress update provider."
+msgstr ""
+
+msgid "Catalog verification"
 msgstr ""
 
 msgid "Changelog"
@@ -133,10 +154,16 @@ msgstr ""
 msgid "Checking status…"
 msgstr ""
 
+msgid "Checksum verification"
+msgstr ""
+
 msgid "Cleanup"
 msgstr ""
 
 msgid "Cleanup is paused unless an audited Elementor version (4.3.3 or 4.3.4) is active. Settings remain available."
+msgstr ""
+
+msgid "Cleanup stays enabled across Elementor updates. Only matching promotional targets are changed; missing targets are skipped."
 msgstr ""
 
 msgid "Close"
@@ -149,6 +176,9 @@ msgid "Compatibility"
 msgstr ""
 
 msgid "Compatible additions only"
+msgstr ""
+
+msgid "Connection failed. Please try again later."
 msgstr ""
 
 msgid "Content"
@@ -253,6 +283,12 @@ msgstr ""
 msgid "GitHub release does not contain the plugin main file."
 msgstr ""
 
+msgid "GitHub repository"
+msgstr ""
+
+msgid "HTTP status: %d."
+msgstr ""
+
 msgid "Hide audited advertising and upgrade links"
 msgstr ""
 
@@ -274,6 +310,9 @@ msgstr ""
 msgid "Improved"
 msgstr ""
 
+msgid "Inactive"
+msgstr ""
+
 msgid "Install and activate this plugin in the network admin."
 msgstr ""
 
@@ -290,6 +329,12 @@ msgid "Installation failed."
 msgstr ""
 
 msgid "Installed"
+msgstr ""
+
+msgid "Installed plugin identity does not match the approved release."
+msgstr ""
+
+msgid "Installed plugins use their normal update provider. Reload the update information and try again."
 msgstr ""
 
 msgid "Installed · inactive"
@@ -355,10 +400,16 @@ msgstr ""
 msgid "Invalid network requirement."
 msgstr ""
 
+msgid "Invalid package cleanup provider."
+msgstr ""
+
 msgid "Invalid platform version."
 msgstr ""
 
 msgid "Invalid plugin series."
+msgstr ""
+
+msgid "Invalid private download limits."
 msgstr ""
 
 msgid "Invalid sort order."
@@ -368,6 +419,9 @@ msgid "Invalid star count."
 msgstr ""
 
 msgid "Invalid stars date."
+msgstr ""
+
+msgid "Invalid status filter."
 msgstr ""
 
 msgid "Jan"
@@ -457,10 +511,19 @@ msgstr ""
 msgid "New"
 msgstr ""
 
+msgid "Newsletter"
+msgstr ""
+
 msgid "No approved plugins match this selection."
 msgstr ""
 
+msgid "No update reported."
+msgstr ""
+
 msgid "Not active"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed. You can try again."
@@ -502,7 +565,13 @@ msgstr ""
 msgid "POST required."
 msgstr ""
 
+msgid "Package download"
+msgstr ""
+
 msgid "Paused: Elementor is not active."
+msgstr ""
+
+msgid "Paused: Elementor is not active. You can prepare your preferences here."
 msgstr ""
 
 msgid "Paused: this Elementor version has not been checked."
@@ -527,6 +596,9 @@ msgid "Plugin is not installed."
 msgstr ""
 
 msgid "Plugin series"
+msgstr ""
+
+msgid "Plugin status"
 msgstr ""
 
 msgid "Plugin website"
@@ -587,6 +659,9 @@ msgid "Reset view"
 msgstr ""
 
 msgid "Retrieve approved catalog updates online"
+msgstr ""
+
+msgid "Safe package cleanup is unavailable for this update provider."
 msgstr ""
 
 msgid "Sat"
@@ -658,6 +733,9 @@ msgstr ""
 msgid "Source: GitHub"
 msgstr ""
 
+msgid "Stage: %1$s. %2$s"
+msgstr ""
+
 msgid "Standard"
 msgstr ""
 
@@ -685,6 +763,9 @@ msgstr ""
 msgid "The approved release could not be verified."
 msgstr ""
 
+msgid "The archive or plugin identity could not be verified. Installation was stopped."
+msgstr ""
+
 msgid "The catalog URL is not an allowed first-party HTTPS endpoint."
 msgstr ""
 
@@ -697,10 +778,19 @@ msgstr ""
 msgid "The catalog is hidden."
 msgstr ""
 
+msgid "The catalog response is invalid, incompatible or too large."
+msgstr ""
+
+msgid "The connection timed out. Please try again later."
+msgstr ""
+
 msgid "The deckerweb catalog could not load. Check platform requirements and the complete Library integration in the host plugin."
 msgstr ""
 
 msgid "The installed plugin identity could not be verified for this catalog update."
+msgstr ""
+
+msgid "The installed plugin identity could not be verified. Use the Plugins screen to review it."
 msgstr ""
 
 msgid "The loaded shared updater does not support host translations. Purify updates are paused."
@@ -710,6 +800,15 @@ msgid "The online catalog is unavailable. Showing cached or bundled entries; onl
 msgstr ""
 
 msgid "The online catalog source is not trusted."
+msgstr ""
+
+msgid "The package checksum does not match the approved release. Installation was stopped."
+msgstr ""
+
+msgid "The package did not pass the archive or plugin identity checks. Installation was stopped."
+msgstr ""
+
+msgid "The package does not match the approved checksum. Installation was stopped."
 msgstr ""
 
 msgid "The plugin must be installed in a stable slug directory."
@@ -727,13 +826,46 @@ msgstr ""
 msgid "The request could not be completed. Check the plugin status before trying again."
 msgstr ""
 
+msgid "The requirements below describe the catalog version for first installation, not an installed-plugin update."
+msgstr ""
+
 msgid "The requirements below describe the offered release."
+msgstr ""
+
+msgid "The secure connection could not be verified."
+msgstr ""
+
+msgid "The secure connection to the update server failed."
+msgstr ""
+
+msgid "The server address could not be resolved."
+msgstr ""
+
+msgid "The server returned HTTP %d. Please try again later."
 msgstr ""
 
 msgid "The update has not been confirmed. You can try again."
 msgstr ""
 
 msgid "The update package does not match this plugin or its requirements."
+msgstr ""
+
+msgid "The update package identity, version or requirements could not be verified."
+msgstr ""
+
+msgid "The update provider did not return valid update data."
+msgstr ""
+
+msgid "The update request timed out. Try again later."
+msgstr ""
+
+msgid "The update server address could not be resolved."
+msgstr ""
+
+msgid "The update server could not be reached. Try again later."
+msgstr ""
+
+msgid "The update server returned an unsuccessful HTTP response."
 msgstr ""
 
 msgid "These details contain component versions and catalog status, without credentials or site content."
@@ -778,7 +910,16 @@ msgstr ""
 msgid "Update available"
 msgstr ""
 
+msgid "Update available: %s"
+msgstr ""
+
 msgid "Update failed."
+msgstr ""
+
+msgid "Update information changed. Reload the page and try again."
+msgstr ""
+
+msgid "Update stopped at %1$s: %2$s"
 msgstr ""
 
 msgid "Update to %s"
@@ -787,10 +928,22 @@ msgstr ""
 msgid "Updated"
 msgstr ""
 
+msgid "Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks."
+msgstr ""
+
 msgid "Updating…"
 msgstr ""
 
+msgid "Use the Plugins screen to manage this installed plugin."
+msgstr ""
+
+msgid "Verified first installations · Independent plugin updates"
+msgstr ""
+
 msgid "Version"
+msgstr ""
+
+msgid "View details"
 msgstr ""
 
 msgid "View plugins"
@@ -809,142 +962,4 @@ msgid "WordPress"
 msgstr ""
 
 msgid "You already use one of my plugins. Find selected additions in the deckerweb tab."
-msgstr ""
-
-msgid "Archive verification"
-msgstr ""
-
-msgid "Catalog approval"
-msgstr ""
-
-msgid "Catalog diagnostics require a public catalog provider."
-msgstr ""
-
-msgid "Checksum verification"
-msgstr ""
-
-msgid "HTTP status: %d."
-msgstr ""
-
-msgid "Invalid package cleanup provider."
-msgstr ""
-
-msgid "Invalid private download limits."
-msgstr ""
-
-msgid "Package download"
-msgstr ""
-
-msgid "Safe package cleanup is unavailable for this update provider."
-msgstr ""
-
-msgid "The archive or plugin identity could not be verified. Installation was stopped."
-msgstr ""
-
-msgid "The package does not match the approved checksum. Installation was stopped."
-msgstr ""
-
-msgid "The secure connection to the update server failed."
-msgstr ""
-
-msgid "The update package identity, version or requirements could not be verified."
-msgstr ""
-
-msgid "The update provider did not return valid update data."
-msgstr ""
-
-msgid "The update request timed out. Try again later."
-msgstr ""
-
-msgid "The update server address could not be resolved."
-msgstr ""
-
-msgid "The update server could not be reached. Try again later."
-msgstr ""
-
-msgid "The update server returned an unsuccessful HTTP response."
-msgstr ""
-
-msgid "Update stopped at %1$s: %2$s"
-msgstr ""
-
-msgid "%1$s of %2$s plugins"
-msgstr ""
-
-msgid "Catalog retrieval does not limit updates of installed plugins. Those use their normal WordPress update provider."
-msgstr ""
-
-msgid "Catalog verification"
-msgstr ""
-
-msgid "Connection failed. Please try again later."
-msgstr ""
-
-msgid "Inactive"
-msgstr ""
-
-msgid "Installed plugin identity does not match the approved release."
-msgstr ""
-
-msgid "Installed plugins use their normal update provider. Reload the update information and try again."
-msgstr ""
-
-msgid "Invalid status filter."
-msgstr ""
-
-msgid "No update reported."
-msgstr ""
-
-msgid "Not installed"
-msgstr ""
-
-msgid "Plugin status"
-msgstr ""
-
-msgid "Stage: %1$s. %2$s"
-msgstr ""
-
-msgid "The catalog response is invalid, incompatible or too large."
-msgstr ""
-
-msgid "The connection timed out. Please try again later."
-msgstr ""
-
-msgid "The installed plugin identity could not be verified. Use the Plugins screen to review it."
-msgstr ""
-
-msgid "The package checksum does not match the approved release. Installation was stopped."
-msgstr ""
-
-msgid "The package did not pass the archive or plugin identity checks. Installation was stopped."
-msgstr ""
-
-msgid "The requirements below describe the catalog version for first installation, not an installed-plugin update."
-msgstr ""
-
-msgid "The secure connection could not be verified."
-msgstr ""
-
-msgid "The server address could not be resolved."
-msgstr ""
-
-msgid "The server returned HTTP %d. Please try again later."
-msgstr ""
-
-msgid "Update available: %s"
-msgstr ""
-
-msgid "Update information changed. Reload the page and try again."
-msgstr ""
-
-msgid "Use the Plugins screen to manage this installed plugin."
-msgstr ""
-
-msgid "Verified first installations · Independent plugin updates"
-msgstr ""
-
-msgid "Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks."
-msgstr ""
-
-msgid "2026-11-09"
 msgstr ""

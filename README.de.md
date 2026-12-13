@@ -4,7 +4,7 @@
 
 Eine ruhigere Elementor-Oberfläche. Geprüfte Werbung ausblenden und die Navigation vereinfachen; Inhalte und gespeicherte Elementor-Einstellungen bleiben erhalten.
 
-[English](README.md) · Version 1.1.2 · WordPress 6.7+ · PHP 8.1+
+[English](README.md) · Version 1.2.0 · WordPress 6.7+ · PHP 8.1+
 
 [Download](https://github.com/deckerweb/purify-elementor/releases/latest) · [FAQ](docs/FAQ.de.md)
 
@@ -32,7 +32,7 @@ Eine ruhigere Elementor-Oberfläche. Geprüfte Werbung ausblenden und die Naviga
 
 ## Installation
 
-Plugin-ZIP unter Plugins → Neues Plugin hinzufügen → Plugin hochladen installieren. Aktivieren und Einstellungen → Purify Elementor öffnen. Änderungen erfordern Administratorrechte (manage_options). Bei fehlendem oder ungeprüftem Elementor pausiert die Bereinigung; Einstellungen bleiben sichtbar; abhängige Änderungen sind während der Pause nicht möglich.
+Plugin-ZIP unter Plugins → Neues Plugin hinzufügen → Plugin hochladen installieren. Aktivieren und Einstellungen → Purify Elementor öffnen. Änderungen erfordern Administratorrechte (manage_options). Ohne aktives Elementor pausiert die Bereinigung; Einstellungen lassen sich weiterhin vorbereiten.
 
 ## Funktionen
 
@@ -40,7 +40,7 @@ Mit Elementor Free werden geprüfte Pro-Menüeinträge und globale Widget-Werbun
 
 ## Grenzen
 
-Die Bereinigung gilt für geprüfte Elementor-Strukturen aus Version 4.3.3, 4.3.4 und 4.3.5. Bei anderen Versionen pausiert sie zum Schutz funktionaler Bedienelemente. Atomic/V4 und Drittanbieterangebote sind nicht vollständig abgedeckt. Technische, Lizenz-, Sicherheits- und Updatehinweise werden nicht pauschal unterdrückt. Verborgene Menüs trennen keine Konto-/MCP-Verbindung. Kein zugesicherter Performancegewinn. Pro 4.3.1 und 4.3.2 wurden ausschließlich anhand der Quellen und Schutzlogik geprüft; vollständige Live-Pro-Kompatibilität ist damit nicht belegt. Der Formular-Workaround gilt nur auf der Purify-Einstellungsseite mit geprüften Elementor-Versionen; andere Formulare und Elementors globales Tracking bleiben unverändert.
+Die Bereinigung arbeitet mit passenden Elementor-Hooks und eindeutig zugeordneten Werbeelementen. Neue Elementor-Versionen schalten sie nicht pauschal ab; fehlende Einzelziele werden übersprungen. Atomic-/V4- und Drittanbieter-Werbung wird nicht vollständig abgedeckt. Technische, Lizenz- und Sicherheitsmeldungen sowie nutzbare Werkzeuge bleiben erhalten. Pro4.3.1/4.3.2 wurden ausschließlich anhand ihrer Quellen und der Schutzlogik geprüft, nicht vollständig auf einer realen Pro-Website.
 
 ## Komponenten
 
@@ -78,11 +78,18 @@ Purify-Einstellungen und Elementor-Daten bleiben erhalten. Nur temporäre Host-/
 
 **Werden alle Elementor-Versionen und Multisite unterstützt?**
 
-Die Bereinigung ist auf die geprüften Versionen 4.3.3, 4.3.4 und 4.3.5 begrenzt. Einstellungen gelten je Website; isolierte Multisite-Prüfungen belegen keine vollständige Live-Pro-/Netzwerk-Kompatibilität.
+Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele werden übersprungen. Einstellungen gelten je Website, auch in Multisite. Keine vollständige Live-Pro-/Netzwerk-Kompatibilitätszusage.
 
 [Fragen nach Themen](docs/FAQ.de.md)
 
 ## Änderungsverlauf
+
+### 1.2.0 · 13. Dezember 2026
+
+- **Verbessert:** Die Bereinigung bleibt nach Elementor-Updates aktiv und überspringt nur nicht mehr vorhandene Werbeziele.
+- **Verbessert:** Website-Einstellungen lassen sich auch bei inaktivem Elementor vorbereiten.
+- **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
+- **Verbessert:** Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer.
 
 ### 1.1.2 · 9. November 2026
 
@@ -122,13 +129,10 @@ Die Bereinigung ist auf die geprüften Versionen 4.3.3, 4.3.4 und 4.3.5 begrenzt
 - **Verbessert:** Pro-Navigation in Free ausblenden; Konto- und MCP-Einstellungen auch in der internen Seitenleiste anwenden.
 - **Behoben:** Oberen Upgrade-Button ausblenden.
 
-### 0.2.2 · 2. Oktober 2026
-
-- **Neu:** Theme-Builder- und globale Widget-Werbung in Free ausblenden; globale Farben und Schriften erhalten.
-- **Behoben:** Leere Pro-Kategorie zusammen mit Werbe-Widgets ausblenden.
-
 ## Autor und Unterstützung
 
 Entwickler und Herausgeber: David Decker – DECKERWEB. GitHub-Direktvertrieb; keine WordPress.org-Fassung. [Issues](https://github.com/deckerweb/purify-elementor/issues) · [Security](SECURITY.md) · [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb)
 
 Copyright © 2026 David Decker – DECKERWEB. GPL-2.0-or-later. Eingebettete Library und Updater stammen von deckerweb und stehen unter derselben Lizenz. Fokus-Grafiken: native SVG-Vektorformen und Schriftkonturen aus IBM Plex Sans (SIL OFL 1.1), ohne eingebettete Rasterbilder oder externe Ressourcen. [Schriftlizenz](assets/artwork/licenses/OFL-IBM-Plex-Sans.txt).
+
+[Plugin website](https://deckerwebplugins.com/de/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=de)

@@ -23,3 +23,12 @@ import re
 keys=sorted({x.replace("\\'", "'") for x in re.findall(r"self::text\( '((?:[^'\\]|\\.)*)'",(r/'includes/core.php').read_text())})
 def phpquote(value):return "'"+value.replace('\\','\\\\').replace("'","\\'")+"'"
 (r/'includes/host-translations.php').write_text("<?php\n/** Literal translations for Purify Elementor; generated from its core source messages. */\ndefined( 'ABSPATH' ) || exit;\n/**\n * Translate a known host message in the active WordPress locale.\n * @param string $message English source text.\n * @return string Localized message or unchanged unknown text.\n */\nfunction purify_elementor_host_text( $message ) {\n    ddw_pe_load_translations();\n    switch ( $message ) {\n"+''.join('        case '+phpquote(key)+':\n            return __( '+phpquote(key)+", 'purify-elementor' );\n" for key in keys)+"        default: return $message;\n    }\n}\n")
+
+# WordPress 6.5+ natively prefers PHP translation catalogs; retain PO/MO/POT for interoperability.
+for locale in ['de_DE', 'de_DE_formal']:
+    translated={en:values.get(locale,values.get('de_DE',en)) for en,values in messages.items()}
+    headers={'project-id-version':'Purify Elementor', 'language':locale, 'content-type':'text/plain; charset=UTF-8', 'plural-forms':'nplurals=2; plural=(n != 1);'}
+    body="<?php\n/** Generated WordPress PHP translations; source: messages.json. */\nreturn [\n"
+    body+=''.join('    '+phpquote(key)+' => '+phpquote(value)+",\n" for key,value in headers.items())
+    body+="    'messages' => [\n"+''.join('        '+phpquote(key)+' => '+phpquote(value)+",\n" for key,value in sorted(translated.items()))+"    ],\n];\n"
+    (langs/f'purify-elementor-{locale}.l10n.php').write_text(body)

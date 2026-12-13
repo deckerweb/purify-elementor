@@ -4,7 +4,7 @@
 
 A calmer Elementor workspace. Hide audited promotions and simplify navigation while keeping content and stored Elementor preferences intact.
 
-[Deutsch](README.de.md) · Version 1.1.2 · WordPress 6.7+ · PHP 8.1+
+[Deutsch](README.de.md) · Version 1.2.0 · WordPress 6.7+ · PHP 8.1+
 
 [Download](https://github.com/deckerweb/purify-elementor/releases/latest) · [FAQ](docs/FAQ.en.md)
 
@@ -32,7 +32,7 @@ A calmer Elementor workspace. Hide audited promotions and simplify navigation wh
 
 ## Installation
 
-Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Missing or unaudited Elementor versions pause cleanup; settings remain accessible.
+Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
 
 ## Features
 
@@ -40,7 +40,7 @@ With Elementor Free, audited Pro-only menu entries and promotional Global Widget
 
 ## Limits
 
-Cleanup targets audited Elementor 4.3.3, 4.3.4 and 4.3.5 structures. Other versions pause cleanup to preserve functional controls. Atomic/V4 and third-party offers are not fully covered. No global suppression of technical, license, security or update notices. Hiding menus does not disconnect Account or MCP. No performance improvement is guaranteed. Pro 4.3.1 and 4.3.2 received source review and protection tests only; full live Pro compatibility is not established. The form workaround is limited to Purify settings with audited Elementor versions; it does not alter other forms or Elementor tracking globally.
+Cleanup uses matching Elementor hooks and specifically identified promotional elements. New Elementor versions do not disable it globally; missing individual targets are skipped. Atomic/V4 and third-party promotions are not fully covered. Technical, license and security notices and usable tools remain available. Pro4.3.1/4.3.2 received source and protection checks only, not a full live Pro-site verification.
 
 ## Components
 
@@ -78,11 +78,18 @@ Purify preferences and Elementor data remain. Only temporary host/shared compone
 
 **Does it support every Elementor version and Multisite?**
 
-Cleanup is limited to audited Elementor 4.3.3, 4.3.4 and 4.3.5. Preferences are per site; isolated Multisite checks do not establish full live Pro/network compatibility.
+Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim.
 
 [FAQ by topic](docs/FAQ.en.md)
 
 ## Changelog
+
+### 1.2.0 · December 13, 2026
+
+- **Improved:** Cleanup remains enabled after Elementor updates and skips only promotional targets that are no longer available.
+- **Improved:** Website preferences can be prepared even when Elementor is inactive.
+- **Improved:** Includes PHP translation files alongside the existing translation formats.
+- **Improved:** Adds plugin details and localized newsletter links to the plugin list and admin footer.
 
 ### 1.1.2 · November 9, 2026
 
@@ -122,13 +129,10 @@ Cleanup is limited to audited Elementor 4.3.3, 4.3.4 and 4.3.5. Preferences are 
 - **Improved:** Hide Pro-only navigation in Free; apply Account and MCP preferences to the internal sidebar.
 - **Fixed:** Hide the top Upgrade button.
 
-### 0.2.2 · October 2, 2026
-
-- **New:** Hide Theme Builder and Global Widgets promotions in Free; preserve global colors and fonts.
-- **Fixed:** Hide the empty Pro category with promotional widgets.
-
 ## Author and support
 
 Developer and publisher: David Decker – DECKERWEB. GitHub direct distribution; no WordPress.org build. [Issues](https://github.com/deckerweb/purify-elementor/issues) · [Security](SECURITY.md) · [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb)
 
 Copyright © 2026 David Decker – DECKERWEB. GPL-2.0-or-later. Embedded Library and updater are deckerweb components under the same license. Focus artwork: native SVG vector shapes and IBM Plex Sans glyph outlines (SIL OFL 1.1), without embedded raster images or external resources. [Font license](assets/artwork/licenses/OFL-IBM-Plex-Sans.txt).
+
+[Plugin website](https://deckerwebplugins.com/en/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=en)

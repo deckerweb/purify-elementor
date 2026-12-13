@@ -2,8 +2,8 @@
 Contributors: deckerweb
 Requires at least: 6.7
 Requires PHP: 8.1
-Tested up to: 7.1
-Stable tag: 1.1.2
+Tested up to: 7.2
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,7 +13,7 @@ A calmer Elementor workspace.
 A calmer Elementor workspace. Hide audited promotions and simplify navigation while keeping content and stored Elementor preferences intact.
 
 == Installation ==
-Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Missing or unaudited Elementor versions pause cleanup; settings remain accessible.
+Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
 
 == Frequently Asked Questions ==
 
@@ -30,9 +30,14 @@ No. Pro widgets, content and license data are not removed. Audited Pro-only entr
 Purify preferences and Elementor data remain. Only temporary host/shared component data is cleaned according to ownership.
 
 = Does it support every Elementor version and Multisite? =
-Cleanup is limited to audited Elementor 4.3.3, 4.3.4 and 4.3.5. Preferences are per site; isolated Multisite checks do not establish full live Pro/network compatibility.
+Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim.
 
 == Changelog ==
+= 1.2.0 · December 13, 2026 =
+* Improved: Cleanup remains enabled after Elementor updates and skips only promotional targets that are no longer available.
+* Improved: Website preferences can be prepared even when Elementor is inactive.
+* Improved: Includes PHP translation files alongside the existing translation formats.
+* Improved: Adds plugin details and localized newsletter links to the plugin list and admin footer.
 = 1.1.2 · November 9, 2026 =
 * Fixed: Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
 = 1.1.1 · October 21, 2026 =
@@ -59,6 +64,3 @@ Cleanup is limited to audited Elementor 4.3.3, 4.3.4 and 4.3.5. Preferences are 
 * New: Direct admin links for Templates, Add New Template, Settings and Element Manager.
 * Improved: Hide Pro-only navigation in Free; apply Account and MCP preferences to the internal sidebar.
 * Fixed: Hide the top Upgrade button.
-= 0.2.2 · October 2, 2026 =
-* New: Hide Theme Builder and Global Widgets promotions in Free; preserve global colors and fonts.
-* Fixed: Hide the empty Pro category with promotional widgets.

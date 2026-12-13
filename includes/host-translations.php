@@ -25,6 +25,8 @@ function purify_elementor_host_text( $message ) {
             return __( 'Checked Elementor versions:', 'purify-elementor' );
         case 'Cleanup':
             return __( 'Cleanup', 'purify-elementor' );
+        case 'Cleanup stays enabled across Elementor updates. Only matching promotional targets are changed; missing targets are skipped.':
+            return __( 'Cleanup stays enabled across Elementor updates. Only matching promotional targets are changed; missing targets are skipped.', 'purify-elementor' );
         case 'Close':
             return __( 'Close', 'purify-elementor' );
         case 'Compatibility':
@@ -47,20 +49,14 @@ function purify_elementor_host_text( $message ) {
             return __( 'Hiding Account or MCP only removes the admin submenu. Connections and services stay intact.', 'purify-elementor' );
         case 'Not active':
             return __( 'Not active', 'purify-elementor' );
-        case 'Paused: Elementor is not active.':
-            return __( 'Paused: Elementor is not active.', 'purify-elementor' );
-        case 'Paused: this Elementor version has not been checked.':
-            return __( 'Paused: this Elementor version has not been checked.', 'purify-elementor' );
+        case 'Paused: Elementor is not active. You can prepare your preferences here.':
+            return __( 'Paused: Elementor is not active. You can prepare your preferences here.', 'purify-elementor' );
         case 'Plugin information':
             return __( 'Plugin information', 'purify-elementor' );
-        case 'Plugin website':
-            return __( 'Plugin website', 'purify-elementor' );
         case 'Pro 4.3.1/4.3.2: source review and protection tests only.':
             return __( 'Pro 4.3.1/4.3.2: source review and protection tests only.', 'purify-elementor' );
         case 'Settings':
             return __( 'Settings', 'purify-elementor' );
-        case 'Settings were not changed because a checked Elementor version is not active.':
-            return __( 'Settings were not changed because a checked Elementor version is not active.', 'purify-elementor' );
         case 'Show the Elementor Home submenu':
             return __( 'Show the Elementor Home submenu', 'purify-elementor' );
         case 'Show the Elementor MCP submenu (free basic capabilities)':

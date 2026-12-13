@@ -2,7 +2,7 @@
 (() => {
     'use strict';
     /* Keep the native Settings API fields; relocate only the routing value that
-     * shadows form.action in Elementor 4.3.3–4.3.5 dashboard tracking. No-JS
+     * shadows form.action in Elementor dashboard tracking. No-JS
      * submissions retain the unmodified WordPress fields and target. */
     const prepareSettingsForm = () => {
         const form = document.getElementById('ddw-pe-settings-form');

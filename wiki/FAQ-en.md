@@ -22,7 +22,7 @@ Purify preferences and Elementor data remain. Only temporary host/shared compone
 
 **Does it support every Elementor version and Multisite?**
 
-Cleanup is limited to audited Elementor 4.3.3, 4.3.4 and 4.3.5. Preferences are per site; isolated Multisite checks do not establish full live Pro/network compatibility.
+Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim.
 
 ## Data, services and integration
 

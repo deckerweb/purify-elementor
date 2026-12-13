@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 · December 13, 2026
+
+- **Improved:** Cleanup remains enabled after Elementor updates and skips only promotional targets that are no longer available.
+- **Improved:** Website preferences can be prepared even when Elementor is inactive.
+- **Improved:** Includes PHP translation files alongside the existing translation formats.
+- **Improved:** Adds plugin details and localized newsletter links to the plugin list and admin footer.
+
 ## 1.1.2 · November 9, 2026
 
 - **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.

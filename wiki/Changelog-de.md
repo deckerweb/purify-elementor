@@ -1,5 +1,12 @@
 # Änderungsverlauf
 
+## 1.2.0 · 13. Dezember 2026
+
+- **Verbessert:** Die Bereinigung bleibt nach Elementor-Updates aktiv und überspringt nur nicht mehr vorhandene Werbeziele.
+- **Verbessert:** Website-Einstellungen lassen sich auch bei inaktivem Elementor vorbereiten.
+- **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
+- **Verbessert:** Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer.
+
 ## 1.1.2 · 9. November 2026
 
 - **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.

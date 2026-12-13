@@ -22,7 +22,7 @@ Purify-Einstellungen und Elementor-Daten bleiben erhalten. Nur temporäre Host-/
 
 **Werden alle Elementor-Versionen und Multisite unterstützt?**
 
-Die Bereinigung ist auf die geprüften Versionen 4.3.3, 4.3.4 und 4.3.5 begrenzt. Einstellungen gelten je Website; isolierte Multisite-Prüfungen belegen keine vollständige Live-Pro-/Netzwerk-Kompatibilität.
+Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele werden übersprungen. Einstellungen gelten je Website, auch in Multisite. Keine vollständige Live-Pro-/Netzwerk-Kompatibilitätszusage.
 
 ## Daten, Dienste und Integration
 
