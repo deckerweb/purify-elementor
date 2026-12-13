@@ -11,6 +11,10 @@
 - **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
 - **Verbessert:** Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer.
 - **Verbessert:** Überarbeitete Plugin-Icons und Banner mit einheitlichen deutschen und englischen Grafiken.
+- **Verbessert:** Purify-Einstellungen erscheinen bei aktivem Elementor in dessen Menü, sonst unter den WordPress-Einstellungen.
+- **Verbessert:** Der Admin-Footer fasst seine rechten Links bei ausreichend Platz in zwei Zeilen zusammen.
+- **Behoben:** Die Toolbar zeigt nur während einer Pause einen kompakten Hinweis mit Fortsetzungsmöglichkeit.
+- **Behoben:** Upgrade-Werbung in der Seitenleiste der Elementor-Startseite wird bei aktiver Bereinigung entfernt.
 
 ## 1.1.2 · 9. November 2026
 

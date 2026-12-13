@@ -13,12 +13,12 @@ A calmer Elementor workspace.
 A calmer Elementor workspace. Hide audited promotions and simplify navigation while keeping content and stored Elementor preferences intact.
 
 == Installation ==
-Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
+Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Elementor → Purify Elementor (or Settings → Purify Elementor when Elementor is inactive). Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
 
 == Frequently Asked Questions ==
 
 = Where are the preferences? =
-Settings → Purify Elementor, or the Settings link in the plugin list.
+Elementor → Purify Elementor while Elementor is active; otherwise Settings → Purify Elementor. The Settings link in the plugin list always leads to the current location.
 
 = Can I keep Home, Account and MCP? =
 Yes. Home is initially hidden; Account and MCP are initially shown. Change their independent preferences without disconnecting services.
@@ -43,6 +43,10 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 * Improved: Includes PHP translation files alongside the existing translation formats.
 * Improved: Adds plugin details and localized newsletter links to the plugin list and admin footer.
 * Improved: Refreshed plugin icons and banners with consistent English and German artwork.
+* Improved: Purify settings appear under Elementor while it is active, with a fallback under WordPress Settings.
+* Improved: The admin footer groups its right-hand links into two rows where space permits.
+* Fixed: The toolbar only shows a compact notice while cleanup is paused, with a resume action.
+* Fixed: Home sidebar upgrade promotions are removed while cleanup is active.
 = 1.1.2 · November 9, 2026 =
 * Fixed: Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
 = 1.1.1 · October 21, 2026 =

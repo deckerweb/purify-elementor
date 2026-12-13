@@ -14,6 +14,8 @@ Alle Purify-Anpassungen lassen sich auf der Einstellungsseite oder im eigenen Pr
 
 Auf der Einstellungsseite lassen sich lokale Supportinformationen öffnen und kopieren. Versionen und aktive Optionen sind enthalten; Website-Adressen, Nutzerdaten, Anmeldetoken und Inhalte fehlen. „Auf dieser Seite nicht geprüft“ kennzeichnet eine konkrete Prüfgrenze und keinen fehlgeschlagenen Kompatibilitätstest. Es erfolgt keine Übertragung an einen externen Dienst. Ist kein Zwischenablagezugriff möglich, den Text markieren und manuell kopieren.
 
+Die Purify-Einstellungen befinden sich bei aktivem Elementor unter Elementor → Purify Elementor, sonst unter Einstellungen → Purify Elementor. Bisherige Einstellungslinks bleiben nutzbar. Es gibt keinen dauerhaften Purify-Eintrag in der Admin-Toolbar; nur während einer aktiven Pause erscheint ein kompakter Hinweis mit Fortsetzungsmöglichkeit. Upgrade-Werbekacheln in der Seitenleiste der Elementor-Startseite werden bei eingeschalteter Werbebereinigung ausgeblendet.
+
 ## Grenzen
 
 Die Bereinigung arbeitet mit passenden Elementor-Hooks und eindeutig zugeordneten Werbeelementen. Neue Elementor-Versionen schalten sie nicht pauschal ab; fehlende Einzelziele werden übersprungen. Atomic-/V4- und Drittanbieter-Werbung wird nicht vollständig abgedeckt. Technische, Lizenz- und Sicherheitsmeldungen sowie nutzbare Werkzeuge bleiben erhalten. Pro4.3.1/4.3.2 wurden ausschließlich anhand ihrer Quellen und der Schutzlogik geprüft, nicht vollständig auf einer realen Pro-Website.

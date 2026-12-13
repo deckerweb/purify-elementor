@@ -6,7 +6,7 @@
 
 **Wo finde ich die Einstellungen?**
 
-Unter Einstellungen → Purify Elementor oder über Einstellungen in der Pluginliste.
+Bei aktivem Elementor unter Elementor → Purify Elementor, sonst unter Einstellungen → Purify Elementor. Der Einstellungen-Link in der Pluginliste führt stets zum passenden Zugang.
 
 **Kann ich Home, Konto und MCP behalten?**
 

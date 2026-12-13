@@ -11,6 +11,10 @@
 - **Improved:** Includes PHP translation files alongside the existing translation formats.
 - **Improved:** Adds plugin details and localized newsletter links to the plugin list and admin footer.
 - **Improved:** Refreshed plugin icons and banners with consistent English and German artwork.
+- **Improved:** Purify settings appear under Elementor while it is active, with a fallback under WordPress Settings.
+- **Improved:** The admin footer groups its right-hand links into two rows where space permits.
+- **Fixed:** The toolbar only shows a compact notice while cleanup is paused, with a resume action.
+- **Fixed:** Home sidebar upgrade promotions are removed while cleanup is active.
 
 ## 1.1.2 · November 9, 2026
 

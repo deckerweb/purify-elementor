@@ -6,7 +6,7 @@
 
 **Where are the preferences?**
 
-Settings → Purify Elementor, or the Settings link in the plugin list.
+Elementor → Purify Elementor while Elementor is active; otherwise Settings → Purify Elementor. The Settings link in the plugin list always leads to the current location.
 
 **Can I keep Home, Account and MCP?**
 

@@ -32,7 +32,7 @@ Eine ruhigere Elementor-Oberfläche. Geprüfte Werbung ausblenden und die Naviga
 
 ## Installation
 
-Plugin-ZIP unter Plugins → Neues Plugin hinzufügen → Plugin hochladen installieren. Aktivieren und Einstellungen → Purify Elementor öffnen. Änderungen erfordern Administratorrechte (manage_options). Ohne aktives Elementor pausiert die Bereinigung; Einstellungen lassen sich weiterhin vorbereiten.
+Plugin-ZIP unter Plugins → Neues Plugin hinzufügen → Plugin hochladen installieren. Aktivieren und Elementor → Purify Elementor öffnen; bei inaktivem Elementor unter Einstellungen → Purify Elementor. Änderungen erfordern Administratorrechte (manage_options). Ohne aktives Elementor pausiert die Bereinigung; Einstellungen lassen sich weiterhin vorbereiten.
 
 ## Funktionen
 
@@ -47,6 +47,8 @@ Website-Administratoren können ein zurückhaltendes oder konsequentes Ausgangsp
 Alle Purify-Anpassungen lassen sich auf der Einstellungsseite oder im eigenen Profil für die aktuelle Anmeldung 15 Minuten pausieren. Website-Einstellungen und andere Nutzer bleiben unverändert. Ein signierter HttpOnly-Cookie bindet die Pause an Website und Anmeldung, läuft automatisch ab und wird nicht in der Datenbank gespeichert. Danach setzt der nächste Seitenaufruf die Bereinigung fort; offene Editor-Tabs werden nie automatisch neu geladen. Vor dem Neuladen bitte Änderungen speichern.
 
 Auf der Einstellungsseite lassen sich lokale Supportinformationen öffnen und kopieren. Versionen und aktive Optionen sind enthalten; Website-Adressen, Nutzerdaten, Anmeldetoken und Inhalte fehlen. „Auf dieser Seite nicht geprüft“ kennzeichnet eine konkrete Prüfgrenze und keinen fehlgeschlagenen Kompatibilitätstest. Es erfolgt keine Übertragung an einen externen Dienst. Ist kein Zwischenablagezugriff möglich, den Text markieren und manuell kopieren.
+
+Die Purify-Einstellungen befinden sich bei aktivem Elementor unter Elementor → Purify Elementor, sonst unter Einstellungen → Purify Elementor. Bisherige Einstellungslinks bleiben nutzbar. Es gibt keinen dauerhaften Purify-Eintrag in der Admin-Toolbar; nur während einer aktiven Pause erscheint ein kompakter Hinweis mit Fortsetzungsmöglichkeit. Upgrade-Werbekacheln in der Seitenleiste der Elementor-Startseite werden bei eingeschalteter Werbebereinigung ausgeblendet.
 
 ## Grenzen
 
@@ -76,7 +78,7 @@ Persönliche Komfortwerkzeuge, Profile und Supportinformationen benötigen das P
 
 **Wo finde ich die Einstellungen?**
 
-Unter Einstellungen → Purify Elementor oder über Einstellungen in der Pluginliste.
+Bei aktivem Elementor unter Elementor → Purify Elementor, sonst unter Einstellungen → Purify Elementor. Der Einstellungen-Link in der Pluginliste führt stets zum passenden Zugang.
 
 **Kann ich Home, Konto und MCP behalten?**
 
@@ -109,6 +111,10 @@ Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele
 - **Verbessert:** Enthält PHP-Übersetzungsdateien zusätzlich zu den bisherigen Übersetzungsformaten.
 - **Verbessert:** Ergänzt Plugin-Details und sprachgerechte Newsletterlinks in Pluginliste und Admin-Footer.
 - **Verbessert:** Überarbeitete Plugin-Icons und Banner mit einheitlichen deutschen und englischen Grafiken.
+- **Verbessert:** Purify-Einstellungen erscheinen bei aktivem Elementor in dessen Menü, sonst unter den WordPress-Einstellungen.
+- **Verbessert:** Der Admin-Footer fasst seine rechten Links bei ausreichend Platz in zwei Zeilen zusammen.
+- **Behoben:** Die Toolbar zeigt nur während einer Pause einen kompakten Hinweis mit Fortsetzungsmöglichkeit.
+- **Behoben:** Upgrade-Werbung in der Seitenleiste der Elementor-Startseite wird bei aktiver Bereinigung entfernt.
 
 ### 1.1.2 · 9. November 2026
 

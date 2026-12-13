@@ -14,6 +14,8 @@ Pause all Purify adjustments for the current login for 15 minutes from the setti
 
 Open local support information on the settings page and copy the displayed report. Versions and active choices are included; site addresses, user identities, login tokens and content are excluded. “Not inspected on this page” is an explicit limitation, not a failed compatibility check. Nothing is sent to an external service. If clipboard access is unavailable, select the text and copy it manually.
 
+Purify settings are available under Elementor → Purify Elementor while Elementor is active, and under Settings → Purify Elementor otherwise. Existing settings links remain usable. The admin toolbar stays free of a permanent Purify entry; during an active pause it offers a compact pause notice and a resume action. Sidebar upgrade cards on the Elementor Home screen are hidden with advertising cleanup enabled.
+
 ## Limits
 
 Cleanup uses matching Elementor hooks and specifically identified promotional elements. New Elementor versions do not disable it globally; missing individual targets are skipped. Atomic/V4 and third-party promotions are not fully covered. Technical, license and security notices and usable tools remain available. Pro4.3.1/4.3.2 received source and protection checks only, not a full live Pro-site verification.

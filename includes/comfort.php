@@ -15,6 +15,7 @@ final class DDW_PE_Comfort {
         add_action( 'personal_options_update', array( __CLASS__, 'save_profile' ) );
         add_action( 'elementor/editor/after_enqueue_scripts', array( __CLASS__, 'editor_assets' ), 1000 );
         add_action( 'admin_bar_menu', array( __CLASS__, 'admin_bar' ), 100 );
+        add_action( 'admin_enqueue_scripts', array( __CLASS__, 'toolbar_assets' ) );
     }
 
     /** @return bool Whether this signed-in user can work with website content. */
@@ -75,7 +76,7 @@ final class DDW_PE_Comfort {
             $value = $until ? $until . '.' . self::signature( $until ) : '';
             setcookie( self::cookie_name(), $value, array( 'expires' => $until ?: time() - HOUR_IN_SECONDS, 'path' => COOKIEPATH ?: '/', 'secure' => is_ssl(), 'httponly' => true, 'samesite' => 'Lax' ) );
         }
-        $fallback = current_user_can( 'manage_options' ) ? admin_url( 'options-general.php?page=purify-elementor' ) : admin_url( 'profile.php#ddw-pe-personal' );
+        $fallback = current_user_can( 'manage_options' ) ? DDW_Purify_Elementor::settings_url() : admin_url( 'profile.php#ddw-pe-personal' );
         $referer = wp_get_referer();
         $return = wp_validate_redirect( is_string( $referer ) ? $referer : '', $fallback );
         $return = remove_query_arg( array( 'settings-updated', 'ddw-pe-saved' ), $return );
@@ -171,13 +172,24 @@ final class DDW_PE_Comfort {
     }
 
     /**
-     * Link to existing personal controls without GET mutations or frontend toolbar additions.
+     * Show a compact temporary pause state, with a nonce-protected POST resume action.
      * @param WP_Admin_Bar $bar WordPress admin toolbar.
-     * @return void Add one admin-only link for eligible signed-in users.
+     * @return void No node while cleanup is running or after the pause has expired.
      */
     public static function admin_bar( $bar ) {
-        if ( ! is_admin() || ! self::allowed() ) { return; }
-        $bar->add_node( array( 'id' => 'ddw-pe-comfort', 'title' => self::is_paused() ? __( 'Purify: paused', 'purify-elementor' ) : 'Purify Elementor', 'href' => current_user_can( 'manage_options' ) ? admin_url( 'options-general.php?page=purify-elementor#ddw-pe-personal-title' ) : admin_url( 'profile.php#ddw-pe-personal' ) ) );
+        if ( ! is_admin() || ! self::allowed() || ! self::is_paused() ) { return; }
+        $url = current_user_can( 'manage_options' ) ? DDW_Purify_Elementor::settings_url() . '#ddw-pe-personal-title' : admin_url( 'profile.php#ddw-pe-personal' );
+        $bar->add_node( array( 'id' => 'ddw-pe-comfort', 'title' => '<span data-ddw-pe-pause-until="' . esc_attr( self::paused_until() ) . '">' . esc_html__( 'Purify: paused', 'purify-elementor' ) . '</span>', 'href' => $url ) );
+        $form = '<form class="ddw-pe-toolbar-resume" method="post" action="' . esc_url( add_query_arg( 'action', 'ddw_pe_personal', admin_url( 'admin-post.php' ) ) ) . '"><input type="hidden" name="mode" value="resume"><input type="hidden" name="ddw_pe_personal_nonce" value="' . esc_attr( wp_create_nonce( 'ddw_pe_personal' ) ) . '"><button type="submit">' . esc_html__( 'Resume cleanup', 'purify-elementor' ) . '</button></form>';
+        $bar->add_node( array( 'id' => 'ddw-pe-resume', 'parent' => 'ddw-pe-comfort', 'title' => $form, 'href' => false ) );
+    }
+
+    /** @return void Load the tiny toolbar stylesheet only for an active personal pause. */
+    public static function toolbar_assets() {
+        if ( self::allowed() && self::is_paused() ) {
+            wp_enqueue_style( 'ddw-pe-toolbar', plugins_url( 'assets/toolbar.css', DDW_PE_PLUGIN_FILE ), array(), DDW_Purify_Elementor::VERSION );
+            wp_enqueue_script( 'ddw-pe-toolbar', plugins_url( 'assets/toolbar.js', DDW_PE_PLUGIN_FILE ), array(), DDW_Purify_Elementor::VERSION, true );
+        }
     }
 
     /** @return string Plain, bounded diagnostic built from local runtime evidence, never external calls. */

@@ -32,7 +32,7 @@ A calmer Elementor workspace. Hide audited promotions and simplify navigation wh
 
 ## Installation
 
-Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Settings → Purify Elementor. Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
+Upload the plugin ZIP under Plugins → Add New → Upload Plugin. Activate it and open Elementor → Purify Elementor (or Settings → Purify Elementor when Elementor is inactive). Administrator permissions (manage_options) are required to change preferences. Without active Elementor, cleanup pauses while preferences remain available for preparation.
 
 ## Features
 
@@ -47,6 +47,8 @@ Website administrators can choose a gentle or thorough starting profile, then ad
 Pause all Purify adjustments for the current login for 15 minutes from the settings page or personal profile. It does not change website settings or other users. A signed HttpOnly cookie binds the pause to the current website and login, expires automatically and is not stored in the database. After expiry, the next page load resumes cleanup; existing editor tabs are never automatically reloaded. Save your changes before reloading.
 
 Open local support information on the settings page and copy the displayed report. Versions and active choices are included; site addresses, user identities, login tokens and content are excluded. “Not inspected on this page” is an explicit limitation, not a failed compatibility check. Nothing is sent to an external service. If clipboard access is unavailable, select the text and copy it manually.
+
+Purify settings are available under Elementor → Purify Elementor while Elementor is active, and under Settings → Purify Elementor otherwise. Existing settings links remain usable. The admin toolbar stays free of a permanent Purify entry; during an active pause it offers a compact pause notice and a resume action. Sidebar upgrade cards on the Elementor Home screen are hidden with advertising cleanup enabled.
 
 ## Limits
 
@@ -76,7 +78,7 @@ Personal comfort tools, profiles and support information require the plugin; the
 
 **Where are the preferences?**
 
-Settings → Purify Elementor, or the Settings link in the plugin list.
+Elementor → Purify Elementor while Elementor is active; otherwise Settings → Purify Elementor. The Settings link in the plugin list always leads to the current location.
 
 **Can I keep Home, Account and MCP?**
 
@@ -109,6 +111,10 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 - **Improved:** Includes PHP translation files alongside the existing translation formats.
 - **Improved:** Adds plugin details and localized newsletter links to the plugin list and admin footer.
 - **Improved:** Refreshed plugin icons and banners with consistent English and German artwork.
+- **Improved:** Purify settings appear under Elementor while it is active, with a fallback under WordPress Settings.
+- **Improved:** The admin footer groups its right-hand links into two rows where space permits.
+- **Fixed:** The toolbar only shows a compact notice while cleanup is paused, with a resume action.
+- **Fixed:** Home sidebar upgrade promotions are removed while cleanup is active.
 
 ### 1.1.2 · November 9, 2026
 

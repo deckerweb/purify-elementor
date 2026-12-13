@@ -68,8 +68,8 @@ final class DDW_PE_Admin_Links {
     /** @return void Output the escaped right-hand footer block, preserving its established order. */
     public static function footer() {
         echo '<span>© 2026 <a href="' . esc_url( 'https://deckerwebplugins.com/' . self::language() . '/' ) . '" target="_blank" rel="noopener noreferrer">David Decker – DECKERWEB</a></span>';
-        echo '<a href="' . esc_url( self::website() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Plugin website', 'purify-elementor' ) . '</a>';
+        echo '<span class="ddw-pe-footer-links"><a href="' . esc_url( self::website() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Plugin website', 'purify-elementor' ) . '</a>';
         echo '<a href="https://github.com/deckerweb/purify-elementor" target="_blank" rel="noopener noreferrer">' . esc_html__( 'GitHub repository', 'purify-elementor' ) . '</a>';
-        echo '<a href="' . esc_url( self::newsletter() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Newsletter', 'purify-elementor' ) . '</a>';
+        echo '<a href="' . esc_url( self::newsletter() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Newsletter', 'purify-elementor' ) . '</a></span>';
     }
 }

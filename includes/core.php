@@ -10,6 +10,8 @@ class DDW_Purify_Elementor {
     const OPTION = 'ddw_purify_elementor';
     /** @var bool Whether this instance is the standalone snippet. */
     private $snippet;
+    /** @var string Actual primary settings screen hook returned by WordPress. */
+    private $settings_hook = 'settings_page_purify-elementor';
     /**
      * Register cleanup hooks and optional settings-page hooks.
      * @param bool $snippet Whether to omit plugin-only administration.
@@ -25,6 +27,7 @@ class DDW_Purify_Elementor {
         add_filter( 'elementor/editor-one/menu/excluded_level3_slugs', array( $this, 'excluded_navigation' ), 999 );
         add_action( 'admin_head', array( $this, 'clean_menus' ), PHP_INT_MAX );
         add_filter( 'elementor_one/upgrade_available', array( $this, 'upgrade_available' ), PHP_INT_MAX );
+        add_filter( 'elementor/core/admin/homescreen', array( $this, 'home_promotion' ), 999 );
         add_action( 'wp_dashboard_setup', array( $this, 'dashboard_widget' ), PHP_INT_MAX );
         add_filter( 'plugin_action_links_elementor/elementor.php', array( $this, 'plugin_links' ), 999 );
         add_filter( 'elementor/admin/dashboard_overview_widget/footer_actions', array( $this, 'dashboard_links' ), 999 );
@@ -181,8 +184,28 @@ class DDW_Purify_Elementor {
         $this->clean_menus();
         $this->shortcuts();
         if ( ! $this->snippet ) {
-            add_options_page( 'Purify Elementor', 'Purify Elementor', 'manage_options', 'purify-elementor', array( $this, 'page' ) );
+            global $submenu;
+            $parent = defined( 'ELEMENTOR_VERSION' ) ? ( isset( $submenu['elementor-home'] ) ? 'elementor-home' : ( isset( $submenu['elementor'] ) ? 'elementor' : '' ) ) : '';
+            // Register the historical address first, then hide its menu entry when Elementor owns the page.
+            $this->settings_hook = add_options_page( 'Purify Elementor', 'Purify Elementor', 'manage_options', 'purify-elementor', array( $this, 'page' ) );
+            if ( $parent ) {
+                remove_submenu_page( 'options-general.php', 'purify-elementor' );
+                $this->settings_hook = add_submenu_page( $parent, 'Purify Elementor', 'Purify Elementor', 'manage_options', 'purify-elementor', array( $this, 'page' ) );
+            }
         }
+    }
+    /** @return string Current host settings address; no Elementor API call is needed for the inactive fallback. */
+    public static function settings_url() {
+        return admin_url( ( defined( 'ELEMENTOR_VERSION' ) ? 'admin.php' : 'options-general.php' ) . '?page=purify-elementor' );
+    }
+    /**
+     * Remove only the named promotional sidebar payload from Elementor's Home data.
+     * @param mixed $data Existing remote Home configuration, including all functional sections.
+     * @return mixed Original configuration or a copy without the audited upsell field.
+     */
+    public function home_promotion( $data ) {
+        if ( $this->active() && $this->options()['cleanup'] && is_array( $data ) ) { unset( $data['sidebar_promotion_variants'] ); }
+        return $data;
     }
     /**
      * Remove explicitly audited submenu entries using current preferences.
@@ -314,12 +337,12 @@ JS;
      * @return void No return value.
      */
     public function settings_assets( $hook ) {
-        if ( in_array( $hook, array( 'settings_page_purify-elementor', 'settings_page_deckerweb-library', 'settings_page_deckerweb-library-network' ), true ) ) {
+        if ( in_array( $hook, array( $this->settings_hook, 'settings_page_purify-elementor', 'settings_page_deckerweb-library', 'settings_page_deckerweb-library-network' ), true ) ) {
             wp_enqueue_style( 'ddw-pe-footer-dialogs', plugins_url( 'assets/footer-dialogs.css', DDW_PE_PLUGIN_FILE ), array(), self::VERSION );
             wp_enqueue_script( 'ddw-pe-footer-dialogs', plugins_url( 'assets/footer-dialogs.js', DDW_PE_PLUGIN_FILE ), array(), self::VERSION, true );
         }
-        if ( 'settings_page_purify-elementor' !== $hook ) { return; }
-        wp_enqueue_style( 'ddw-pe-settings', plugins_url( 'assets/settings.css', DDW_PE_PLUGIN_FILE ), array(), self::VERSION );
+        if ( ! in_array( $hook, array( $this->settings_hook, 'settings_page_purify-elementor' ), true ) ) { return; }
+        wp_enqueue_style( 'ddw-pe-settings', plugins_url( 'assets/settings.css', DDW_PE_PLUGIN_FILE ), array(), self::VERSION . '.' . filemtime( dirname( __DIR__ ) . '/assets/settings.css' ) );
         wp_enqueue_script( 'ddw-pe-settings', plugins_url( 'assets/settings.js', DDW_PE_PLUGIN_FILE ), array(), self::VERSION, true );
         wp_localize_script( 'ddw-pe-settings', 'ddwPeSettings', array( 'copied' => self::text( 'Copied.', 'Kopiert.' ), 'select' => self::text( 'Select and copy the information manually.', 'Informationen bitte markieren und manuell kopieren.' ) ) );
     }
@@ -454,7 +477,7 @@ JS;
      */
     public function settings_link( $links ) {
         if ( current_user_can( 'manage_options' ) ) {
-            $links = array_merge( array( 'settings' => '<a href="' . esc_url( admin_url( 'options-general.php?page=purify-elementor' ) ) . '">' . esc_html( self::text( 'Settings', 'Einstellungen' ) ) . '</a>' ), $links );
+            $links = array_merge( array( 'settings' => '<a href="' . esc_url( self::settings_url() ) . '">' . esc_html( self::text( 'Settings', 'Einstellungen' ) ) . '</a>' ), $links );
         }
         return $links;
     }
@@ -483,7 +506,7 @@ JS;
      */
     public function admin_notice() {
         $screen = get_current_screen();
-        if ( empty( $GLOBALS['ddw_pe_updater_unavailable'] ) || ! current_user_can( 'manage_options' ) || ! $screen || 'settings_page_purify-elementor' !== $screen->id ) { return; }
+        if ( empty( $GLOBALS['ddw_pe_updater_unavailable'] ) || ! current_user_can( 'manage_options' ) || ! $screen || ! in_array( $screen->id, array( $this->settings_hook, 'settings_page_purify-elementor' ), true ) ) { return; }
         echo '<div class="notice notice-warning"><p>' . esc_html( self::text( 'The loaded shared updater does not support host translations. Purify updates are paused.', 'Der geladene gemeinsame Updater unterstützt keine Host-Übersetzungen. Purify-Updates pausieren.' ) ) . '</p></div>';
     }
     /**
@@ -529,6 +552,8 @@ JS;
             'show_mcp' => self::text( 'Show the Elementor MCP submenu (free basic capabilities)', 'Elementor-MCP-Untermenü anzeigen (kostenlose Grundfunktionen)' ),
         );
         echo '<div class="wrap ddw-pe-root"><header class="ddw-pe-header"><img class="ddw-pe-icon" src="' . esc_url( plugins_url( 'assets/artwork/icon-' . ( 0 === strpos( self::locale(), 'de' ) ? 'de' : 'en' ) . '.svg', DDW_PE_PLUGIN_FILE ) ) . '" alt="" width="64" height="64"><div><h1>Purify Elementor</h1><p>' . esc_html( self::text( 'A calmer Elementor workspace. Existing content and stored Elementor preferences remain intact.', 'Eine ruhigere Elementor-Oberfläche. Vorhandene Inhalte und gespeicherte Elementor-Einstellungen bleiben erhalten.' ) ) . '</p></div></header><hr class="wp-header-end">';
+        // WordPress prints Settings API messages automatically only for the Settings parent.
+        if ( 'options-general.php' !== ( $GLOBALS['parent_file'] ?? '' ) ) { settings_errors(); }
         $this->compatibility_status();
         echo '<form id="ddw-pe-settings-form" action="options.php" method="post" data-ddw-pe-tracking-workaround="1">';
         settings_fields( 'ddw_purify_elementor' );
