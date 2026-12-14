@@ -1,6 +1,7 @@
-#elementor-panel.ddw-pe-compact .elementor-element .icon{font-size:23px;margin-block:7px}
-#elementor-panel.ddw-pe-compact .elementor-element .title{font-size:11px;line-height:1.35;padding:0 6px 8px;white-space:normal;overflow-wrap:anywhere;min-height:30px}
-#elementor-panel.ddw-pe-compact .elementor-element{min-height:76px}
+#elementor-panel.ddw-pe-compact .elementor-element .icon{font-size:23px;line-height:1;padding-block-start:8px;margin:0}
+#elementor-panel.ddw-pe-compact .elementor-element .title-wrapper{height:auto;min-height:32px}
+#elementor-panel.ddw-pe-compact .elementor-element .title{font-size:11px;line-height:1.35;padding:0 6px 6px;white-space:normal;overflow-wrap:anywhere}
+#elementor-panel.ddw-pe-compact .elementor-element{min-height:64px}
 #elementor-panel.ddw-pe-compact .elementor-element:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
 #elementor-template-library-templates.ddw-pe-free-templates .elementor-template-library-template-remote.ddw-pe-paid-template{display:none!important}
 #ddw-pe-free-filter{padding:10px 20px;text-align:start;border-bottom:1px solid #9995;color:inherit}

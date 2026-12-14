@@ -12,6 +12,7 @@
 * Improved: The admin footer groups its right-hand links into two rows where space permits.
 * Fixed: The toolbar only shows a compact notice while cleanup is paused, with a resume action.
 * Fixed: Home sidebar upgrade promotions are removed while cleanup is active.
+* Fixed: Compact widget tiles use less space without hiding widgets or clipping their names.
 = 1.1.2 · November 9, 2026 =
 * Fixed: Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
 = 1.1.1 · October 21, 2026 =

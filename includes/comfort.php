@@ -213,7 +213,7 @@ final class DDW_PE_Comfort {
         $preferences = self::preferences();
         $paused = self::paused_until();
         if ( ! $paused && ! $preferences['compact'] && ! $preferences['free_templates'] ) { return; }
-        wp_enqueue_style( 'ddw-pe-editor-comfort', plugins_url( 'assets/editor-comfort.css', DDW_PE_PLUGIN_FILE ), array(), DDW_Purify_Elementor::VERSION );
+        wp_enqueue_style( 'ddw-pe-editor-comfort', plugins_url( 'assets/editor-comfort.css', DDW_PE_PLUGIN_FILE ), array(), DDW_Purify_Elementor::VERSION . '.' . filemtime( dirname( __DIR__ ) . '/assets/editor-comfort.css' ) );
         wp_enqueue_script( 'ddw-pe-editor-comfort', plugins_url( 'assets/editor-comfort.js', DDW_PE_PLUGIN_FILE ), array( 'elementor-editor' ), DDW_Purify_Elementor::VERSION, true );
         wp_localize_script( 'ddw-pe-editor-comfort', 'ddwPeComfort', array( 'compact' => ! $paused && $preferences['compact'], 'freeTemplates' => ! $paused && $preferences['free_templates'], 'pausedUntil' => $paused, 'action' => add_query_arg( 'action', 'ddw_pe_personal', admin_url( 'admin-post.php' ) ), 'nonce' => wp_create_nonce( 'ddw_pe_personal' ), 'labels' => array( 'free' => __( 'Hide paid templates', 'purify-elementor' ), 'hint' => __( 'Local, cloud and unclassified templates remain visible. A free account may still be required.', 'purify-elementor' ), 'empty' => __( 'No clearly free templates are visible in these results. Turn off the filter to see all results.', 'purify-elementor' ), 'pause' => __( 'Purify is paused for this login.', 'purify-elementor' ), 'ended' => __( 'The pause has ended. Save your changes, then reload to restore cleanup.', 'purify-elementor' ), 'resume' => __( 'Resume cleanup', 'purify-elementor' ) ) ) );
     }

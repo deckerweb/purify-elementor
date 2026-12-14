@@ -115,6 +115,7 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 - **Improved:** The admin footer groups its right-hand links into two rows where space permits.
 - **Fixed:** The toolbar only shows a compact notice while cleanup is paused, with a resume action.
 - **Fixed:** Home sidebar upgrade promotions are removed while cleanup is active.
+- **Fixed:** Compact widget tiles use less space without hiding widgets or clipping their names.
 
 ### 1.1.2 · November 9, 2026
 

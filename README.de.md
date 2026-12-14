@@ -115,6 +115,7 @@ Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele
 - **Verbessert:** Der Admin-Footer fasst seine rechten Links bei ausreichend Platz in zwei Zeilen zusammen.
 - **Behoben:** Die Toolbar zeigt nur während einer Pause einen kompakten Hinweis mit Fortsetzungsmöglichkeit.
 - **Behoben:** Upgrade-Werbung in der Seitenleiste der Elementor-Startseite wird bei aktiver Bereinigung entfernt.
+- **Fixed:** Kompakte Widgetkacheln benötigen weniger Platz, ohne Widgets auszublenden oder ihre Namen abzuschneiden.
 
 ### 1.1.2 · 9. November 2026
 
