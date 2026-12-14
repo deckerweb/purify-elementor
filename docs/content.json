@@ -1,7 +1,7 @@
 {
   "history": {
     "1.2.0": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "en": [
         [
           "New",
@@ -430,7 +430,29 @@
           "Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim."
         ]
       ],
-      "project_links": "[Plugin website](https://deckerwebplugins.com/en/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=en)"
+      "project_links": "[Plugin website](https://deckerwebplugins.com/en/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=en)",
+      "screenshots": [
+        {
+          "name": "settings",
+          "alt": "Manage website cleanup and personal editor preferences separately",
+          "caption": "Website cleanup, starting profiles and personal preferences on one page."
+        },
+        {
+          "name": "compact",
+          "alt": "Compact widget overview beside a neutral example page in the Elementor editor",
+          "caption": "The compact view keeps the same widgets in shorter tiles."
+        },
+        {
+          "name": "pause",
+          "alt": "Active personal cleanup pause with a resume action in the toolbar",
+          "caption": "The pause applies only to this login. Resume cleanup from the toolbar at any time."
+        },
+        {
+          "name": "diagnostic",
+          "alt": "Expanded local support information with a copy button",
+          "caption": "Local versions and diagnostic limits without site addresses or user details."
+        }
+      ]
     },
     "de": {
       "about": "Eine ruhigere Elementor-Oberfläche. Geprüfte Werbung ausblenden und die Navigation vereinfachen; Inhalte und gespeicherte Elementor-Einstellungen bleiben erhalten.",
@@ -470,7 +492,29 @@
           "Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele werden übersprungen. Einstellungen gelten je Website, auch in Multisite. Keine vollständige Live-Pro-/Netzwerk-Kompatibilitätszusage."
         ]
       ],
-      "project_links": "[Plugin website](https://deckerwebplugins.com/de/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=de)"
+      "project_links": "[Plugin website](https://deckerwebplugins.com/de/plugins/purify-elementor/) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=purify-elementor&platform=github&lang=de)",
+      "screenshots": [
+        {
+          "name": "settings",
+          "alt": "Website-Einstellungen und persönliche Editor-Vorlieben getrennt verwalten",
+          "caption": "Website-Einstellungen, Ausgangsprofile und persönliche Vorlieben auf einer Seite."
+        },
+        {
+          "name": "compact",
+          "alt": "Kompakte Widgetübersicht im Elementor-Editor neben einer neutralen Beispielseite",
+          "caption": "Die kompakte Ansicht zeigt dieselben Widgets mit flacheren Kacheln."
+        },
+        {
+          "name": "pause",
+          "alt": "Aktive persönliche Bereinigungspause mit Fortsetzen in der Toolbar",
+          "caption": "Die Pause gilt nur für diese Anmeldung. In der Toolbar lässt sie sich jederzeit beenden."
+        },
+        {
+          "name": "diagnostic",
+          "alt": "Aufgeklappte lokale Supportinformationen mit Kopierknopf",
+          "caption": "Lokale Diagnose mit Versionen und Prüfgrenzen, ohne Website-Adresse oder Nutzerdaten."
+        }
+      ]
     }
   },
   "version": "1.2.0",

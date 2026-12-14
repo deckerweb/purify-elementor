@@ -19,6 +19,7 @@ Eine ruhigere Elementor-Oberfläche. Geprüfte Werbung ausblenden und die Naviga
 - [Daten und Multisite](#daten-und-multisite)
 - [Snippet](#snippet)
 - [FAQ](#faq)
+- [Screenshots](#screenshots)
 - [Änderungsverlauf](#änderungsverlauf)
 - [Autor und Unterstützung](#autor-und-unterstützung)
 
@@ -98,9 +99,19 @@ Die Bereinigung bleibt bei neuen Elementor-Versionen aktiv; fehlende Einzelziele
 
 [Fragen nach Themen](docs/FAQ.de.md)
 
+## Screenshots
+
+![Website-Einstellungen und persönliche Editor-Vorlieben getrennt verwalten](docs/screenshots/settings-de.png)
+
+Website-Einstellungen, Ausgangsprofile und persönliche Vorlieben auf einer Seite.
+
+![Kompakte Widgetübersicht im Elementor-Editor neben einer neutralen Beispielseite](docs/screenshots/compact-de.png)
+
+Die kompakte Ansicht zeigt dieselben Widgets mit flacheren Kacheln.
+
 ## Änderungsverlauf
 
-### 1.2.0 · 13. Dezember 2026
+### 1.2.0 · 14. Dezember 2026
 
 - **Neu:** Purify für die aktuelle Anmeldung 15 Minuten pausieren, ohne Website-Einstellungen zu ändern.
 - **Neu:** Lokale Supportinformationen ohne Website-Adressen, Nutzerdaten oder Inhalte kopieren.

@@ -19,6 +19,7 @@ A calmer Elementor workspace. Hide audited promotions and simplify navigation wh
 - [Data and Multisite](#data-and-multisite)
 - [Snippet](#snippet)
 - [FAQ](#faq)
+- [Screenshots](#screenshots)
 - [Changelog](#changelog)
 - [Author and support](#author-and-support)
 
@@ -98,9 +99,19 @@ Cleanup stays enabled on new Elementor versions; missing individual targets are 
 
 [FAQ by topic](docs/FAQ.en.md)
 
+## Screenshots
+
+![Manage website cleanup and personal editor preferences separately](docs/screenshots/settings-en.png)
+
+Website cleanup, starting profiles and personal preferences on one page.
+
+![Compact widget overview beside a neutral example page in the Elementor editor](docs/screenshots/compact-en.png)
+
+The compact view keeps the same widgets in shorter tiles.
+
 ## Changelog
 
-### 1.2.0 · December 13, 2026
+### 1.2.0 · December 14, 2026
 
 - **New:** Temporarily pause Purify for the current login for 15 minutes without changing website settings.
 - **New:** Copy local support information without site addresses, user details or content.

@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0 · December 13, 2026
+## 1.2.0 · December 14, 2026
 
 - **New:** Temporarily pause Purify for the current login for 15 minutes without changing website settings.
 - **New:** Copy local support information without site addresses, user details or content.

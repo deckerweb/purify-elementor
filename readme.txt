@@ -33,7 +33,7 @@ Website preferences, personal editor choices and Elementor data remain. The comp
 Cleanup stays enabled on new Elementor versions; missing individual targets are skipped. Preferences belong to each website, including Multisite. No full live Pro/network compatibility claim.
 
 == Changelog ==
-= 1.2.0 · December 13, 2026 =
+= 1.2.0 · December 14, 2026 =
 * New: Temporarily pause Purify for the current login for 15 minutes without changing website settings.
 * New: Copy local support information without site addresses, user details or content.
 * New: Use gentle or thorough cleanup profiles as editable starting points.

@@ -16,6 +16,24 @@ Open local support information on the settings page and copy the displayed repor
 
 Purify settings are available under Elementor → Purify Elementor while Elementor is active, and under Settings → Purify Elementor otherwise. Existing settings links remain usable. The admin toolbar stays free of a permanent Purify entry; during an active pause it offers a compact pause notice and a resume action. Sidebar upgrade cards on the Elementor Home screen are hidden with advertising cleanup enabled.
 
+## In practice
+
+### Website cleanup, starting profiles and personal preferences on one page.
+
+![Manage website cleanup and personal editor preferences separately](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/settings-en.png)
+
+### The compact view keeps the same widgets in shorter tiles.
+
+![Compact widget overview beside a neutral example page in the Elementor editor](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/compact-en.png)
+
+### The pause applies only to this login. Resume cleanup from the toolbar at any time.
+
+![Active personal cleanup pause with a resume action in the toolbar](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/pause-en.png)
+
+### Local versions and diagnostic limits without site addresses or user details.
+
+![Expanded local support information with a copy button](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/diagnostic-en.png)
+
 ## Limits
 
 Cleanup uses matching Elementor hooks and specifically identified promotional elements. New Elementor versions do not disable it globally; missing individual targets are skipped. Atomic/V4 and third-party promotions are not fully covered. Technical, license and security notices and usable tools remain available. Pro4.3.1/4.3.2 received source and protection checks only, not a full live Pro-site verification.

@@ -1,4 +1,4 @@
-= 1.2.0 · 13. Dezember 2026 =
+= 1.2.0 · 14. Dezember 2026 =
 * Neu: Purify für die aktuelle Anmeldung 15 Minuten pausieren, ohne Website-Einstellungen zu ändern.
 * Neu: Lokale Supportinformationen ohne Website-Adressen, Nutzerdaten oder Inhalte kopieren.
 * Neu: Zurückhaltende oder konsequente Bereinigungsprofile als anpassbare Ausgangspunkte verwenden.

@@ -16,6 +16,24 @@ Auf der Einstellungsseite lassen sich lokale Supportinformationen öffnen und ko
 
 Die Purify-Einstellungen befinden sich bei aktivem Elementor unter Elementor → Purify Elementor, sonst unter Einstellungen → Purify Elementor. Bisherige Einstellungslinks bleiben nutzbar. Es gibt keinen dauerhaften Purify-Eintrag in der Admin-Toolbar; nur während einer aktiven Pause erscheint ein kompakter Hinweis mit Fortsetzungsmöglichkeit. Upgrade-Werbekacheln in der Seitenleiste der Elementor-Startseite werden bei eingeschalteter Werbebereinigung ausgeblendet.
 
+## So sieht es aus
+
+### Website-Einstellungen, Ausgangsprofile und persönliche Vorlieben auf einer Seite.
+
+![Website-Einstellungen und persönliche Editor-Vorlieben getrennt verwalten](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/settings-de.png)
+
+### Die kompakte Ansicht zeigt dieselben Widgets mit flacheren Kacheln.
+
+![Kompakte Widgetübersicht im Elementor-Editor neben einer neutralen Beispielseite](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/compact-de.png)
+
+### Die Pause gilt nur für diese Anmeldung. In der Toolbar lässt sie sich jederzeit beenden.
+
+![Aktive persönliche Bereinigungspause mit Fortsetzen in der Toolbar](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/pause-de.png)
+
+### Lokale Diagnose mit Versionen und Prüfgrenzen, ohne Website-Adresse oder Nutzerdaten.
+
+![Aufgeklappte lokale Supportinformationen mit Kopierknopf](https://raw.githubusercontent.com/deckerweb/purify-elementor/main/docs/screenshots/diagnostic-de.png)
+
 ## Grenzen
 
 Die Bereinigung arbeitet mit passenden Elementor-Hooks und eindeutig zugeordneten Werbeelementen. Neue Elementor-Versionen schalten sie nicht pauschal ab; fehlende Einzelziele werden übersprungen. Atomic-/V4- und Drittanbieter-Werbung wird nicht vollständig abgedeckt. Technische, Lizenz- und Sicherheitsmeldungen sowie nutzbare Werkzeuge bleiben erhalten. Pro4.3.1/4.3.2 wurden ausschließlich anhand ihrer Quellen und der Schutzlogik geprüft, nicht vollständig auf einer realen Pro-Website.
